@@ -1,0 +1,174 @@
+/* Static decompilation of LeonidaLoader_v0.6.elf. Types and names may be inferred. */
+
+void pred8x8l_vertical_right_8_c(undefined1 *param_1,int param_2,int param_3,long param_4)
+
+{
+  byte bVar1;
+  byte bVar2;
+  byte bVar3;
+  byte bVar4;
+  byte bVar5;
+  byte bVar6;
+  byte bVar7;
+  byte bVar8;
+  byte bVar9;
+  byte bVar10;
+  byte bVar11;
+  byte bVar12;
+  byte bVar13;
+  long lVar14;
+  long lVar15;
+  undefined1 uVar16;
+  long lVar17;
+  byte *pbVar18;
+  long lVar19;
+  uint uVar20;
+  uint uVar21;
+  long lVar22;
+  uint uVar23;
+  long lVar24;
+  uint uVar25;
+  uint uVar26;
+  uint uVar27;
+  uint uVar28;
+  long lVar29;
+  uint uVar30;
+  
+  lVar29 = (ulong)~(uint)param_4 << 0x20;
+  lVar14 = lVar29;
+  if (param_2 == 0) {
+    lVar14 = param_4 * -0x100000000;
+  }
+  bVar1 = param_1[param_4 * -0x100000000 >> 0x20];
+  bVar2 = param_1[lVar14 >> 0x20];
+  lVar14 = param_4 << 0x20;
+  bVar3 = param_1[0x100000000 - lVar14 >> 0x20];
+  bVar4 = param_1[0x200000000 - lVar14 >> 0x20];
+  bVar5 = param_1[0x300000000 - lVar14 >> 0x20];
+  bVar6 = param_1[0x400000000 - lVar14 >> 0x20];
+  bVar7 = param_1[0x500000000 - lVar14 >> 0x20];
+  bVar8 = param_1[0x600000000 - lVar14 >> 0x20];
+  bVar9 = param_1[0x700000000 - lVar14 >> 0x20];
+  bVar10 = bVar9;
+  if (param_3 != 0) {
+    bVar10 = param_1[0x800000000 - lVar14 >> 0x20];
+  }
+  lVar29 = lVar29 >> 0x20;
+  pbVar18 = param_1 + lVar29;
+  if (param_2 == 0) {
+    pbVar18 = param_1 + -1;
+  }
+  bVar11 = param_1[lVar14 + -0x100000000 >> 0x20];
+  bVar12 = param_1[-1];
+  lVar19 = (long)(int)(uint)param_4;
+  uVar23 = (uint)(byte)param_1[lVar19 * 2 + -1];
+  uVar25 = bVar11 + 2 + (uint)*pbVar18 + (uint)bVar12 * 2 >> 2;
+  uVar26 = (uint)(byte)param_1[lVar19 * 4 + -1];
+  lVar15 = param_4 * 0x500000000 >> 0x20;
+  lVar22 = param_4 * 0x300000000 >> 0x20;
+  uVar28 = (uint)(byte)param_1[lVar15 + -1];
+  uVar20 = (uint)(byte)param_1[lVar22 + -1];
+  uVar21 = bVar11 + 2 + uVar23 * 2 + uVar20 >> 2;
+  uVar30 = uVar26 + 2 + uVar23 + uVar20 * 2 >> 2;
+  uVar27 = uVar28 + 2 + uVar20 + uVar26 * 2 >> 2;
+  lVar24 = param_4 * 0x600000000 >> 0x20;
+  uVar20 = (byte)param_1[lVar24 + -1] + 2 + uVar26 + uVar28 * 2 >> 2;
+  lVar17 = param_4 * 0x700000000 >> 0x20;
+  bVar13 = param_1[lVar17 + -1];
+  uVar26 = bVar1 + 2 + (uint)bVar12 + (uint)(byte)param_1[lVar29] * 2 >> 2;
+  param_1[lVar24] = (char)(uVar20 + 2 + uVar30 + uVar27 * 2 >> 2);
+  param_1[lVar17] =
+       (char)((bVar13 + 2 + uVar28 + (uint)(byte)param_1[lVar24 + -1] * 2 >> 2) + 2 +
+              uVar27 + uVar20 * 2 >> 2);
+  uVar20 = uVar23 + 2 + (uint)bVar12 + (uint)bVar11 * 2 >> 2;
+  uVar16 = (undefined1)(uVar20 + 2 + uVar21 * 2 + uVar30 >> 2);
+  param_1[lVar24 + 1] = uVar16;
+  param_1[lVar19 * 4] = uVar16;
+  uVar16 = (undefined1)(uVar21 + 2 + uVar30 * 2 + uVar27 >> 2);
+  param_1[lVar17 + 1] = uVar16;
+  param_1[lVar15] = uVar16;
+  uVar16 = (undefined1)(uVar20 + 2 + uVar25 * 2 + uVar26 >> 2);
+  param_1[lVar24 + 2] = uVar16;
+  param_1[lVar19 * 4 + 1] = uVar16;
+  param_1[lVar19 * 2] = uVar16;
+  uVar16 = (undefined1)(uVar21 + 2 + uVar25 + uVar20 * 2 >> 2);
+  param_1[lVar17 + 2] = uVar16;
+  param_1[lVar15 + 1] = uVar16;
+  param_1[lVar22] = uVar16;
+  uVar20 = bVar3 + 2 + (uint)bVar2 + (uint)bVar1 * 2 >> 2;
+  uVar16 = (undefined1)(uVar20 + 2 + uVar25 + uVar26 * 2 >> 2);
+  param_1[lVar17 + 3] = uVar16;
+  param_1[lVar15 + 2] = uVar16;
+  param_1[lVar22 + 1] = uVar16;
+  param_1[lVar14 >> 0x20] = uVar16;
+  uVar16 = (undefined1)(uVar20 + 1 + uVar26 >> 1);
+  param_1[lVar24 + 3] = uVar16;
+  param_1[lVar19 * 4 + 2] = uVar16;
+  param_1[lVar19 * 2 + 1] = uVar16;
+  *param_1 = uVar16;
+  uVar21 = bVar1 + 2 + (uint)bVar3 * 2 + (uint)bVar4 >> 2;
+  uVar16 = (undefined1)(uVar21 + 2 + uVar20 * 2 + uVar26 >> 2);
+  param_1[lVar17 + 4] = uVar16;
+  param_1[lVar15 + 3] = uVar16;
+  param_1[lVar22 + 2] = uVar16;
+  param_1[lVar14 + 0x100000000 >> 0x20] = uVar16;
+  uVar16 = (undefined1)(uVar20 + 1 + uVar21 >> 1);
+  param_1[lVar24 + 4] = uVar16;
+  param_1[lVar19 * 4 + 3] = uVar16;
+  param_1[lVar19 * 2 + 2] = uVar16;
+  param_1[1] = uVar16;
+  uVar23 = bVar3 + 2 + (uint)bVar4 * 2 + (uint)bVar5 >> 2;
+  uVar16 = (undefined1)(uVar20 + 2 + uVar21 * 2 + uVar23 >> 2);
+  param_1[lVar17 + 5] = uVar16;
+  param_1[lVar15 + 4] = uVar16;
+  param_1[lVar22 + 3] = uVar16;
+  param_1[lVar14 + 0x200000000 >> 0x20] = uVar16;
+  uVar16 = (undefined1)(uVar21 + 1 + uVar23 >> 1);
+  param_1[lVar24 + 5] = uVar16;
+  param_1[lVar19 * 4 + 4] = uVar16;
+  param_1[lVar19 * 2 + 3] = uVar16;
+  param_1[2] = uVar16;
+  uVar20 = bVar6 + 2 + (uint)bVar4 + (uint)bVar5 * 2 >> 2;
+  uVar16 = (undefined1)(uVar21 + 2 + uVar23 * 2 + uVar20 >> 2);
+  param_1[lVar17 + 6] = uVar16;
+  param_1[lVar15 + 5] = uVar16;
+  param_1[lVar22 + 4] = uVar16;
+  param_1[lVar14 + 0x300000000 >> 0x20] = uVar16;
+  uVar16 = (undefined1)(uVar23 + 1 + uVar20 >> 1);
+  param_1[lVar24 + 6] = uVar16;
+  param_1[lVar19 * 4 + 5] = uVar16;
+  param_1[lVar19 * 2 + 4] = uVar16;
+  param_1[3] = uVar16;
+  uVar21 = bVar7 + 2 + (uint)bVar5 + (uint)bVar6 * 2 >> 2;
+  uVar16 = (undefined1)(uVar21 + 2 + uVar23 + uVar20 * 2 >> 2);
+  param_1[lVar17 + 7] = uVar16;
+  param_1[lVar15 + 6] = uVar16;
+  param_1[lVar22 + 5] = uVar16;
+  param_1[lVar14 + 0x400000000 >> 0x20] = uVar16;
+  uVar16 = (undefined1)(uVar20 + 1 + uVar21 >> 1);
+  param_1[lVar24 + 7] = uVar16;
+  param_1[lVar19 * 4 + 6] = uVar16;
+  param_1[lVar19 * 2 + 5] = uVar16;
+  param_1[4] = uVar16;
+  uVar23 = bVar6 + 2 + (uint)bVar7 * 2 + (uint)bVar8 >> 2;
+  uVar16 = (undefined1)(uVar23 + 2 + uVar20 + uVar21 * 2 >> 2);
+  param_1[lVar15 + 7] = uVar16;
+  param_1[lVar22 + 6] = uVar16;
+  param_1[lVar14 + 0x500000000 >> 0x20] = uVar16;
+  uVar16 = (undefined1)(uVar21 + 1 + uVar23 >> 1);
+  param_1[lVar19 * 4 + 7] = uVar16;
+  param_1[lVar19 * 2 + 6] = uVar16;
+  param_1[5] = uVar16;
+  uVar20 = bVar7 + 2 + (uint)bVar8 * 2 + (uint)bVar9 >> 2;
+  uVar16 = (undefined1)(uVar20 + 2 + uVar21 + uVar23 * 2 >> 2);
+  param_1[lVar22 + 7] = uVar16;
+  param_1[lVar14 + 0x600000000 >> 0x20] = uVar16;
+  uVar21 = bVar10 + 2 + (uint)bVar8 + (uint)bVar9 * 2 >> 2;
+  uVar16 = (undefined1)(uVar23 + 1 + uVar20 >> 1);
+  param_1[lVar19 * 2 + 7] = uVar16;
+  param_1[6] = uVar16;
+  param_1[lVar14 + 0x700000000 >> 0x20] = (char)(uVar21 + 2 + uVar23 + uVar20 * 2 >> 2);
+  param_1[7] = (char)(uVar20 + 1 + uVar21 >> 1);
+  return;
+}
+

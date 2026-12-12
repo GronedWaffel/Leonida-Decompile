@@ -1,0 +1,977 @@
+{
+  "source_sha256": "c4024da2a8e6e1958fb61c83de31e1427ddce7d9740f81f20db515cd6a8dccf0",
+  "notes": [
+    "Table names are inferred from the contents. Index order, repeated names, spelling and HTML entities are preserved.",
+    "Each vehicle part includes the two bytes after its label index. The group and flags interpretations are inferred.",
+    "The final pool mixes pattern and material labels. Their assignment to individual models or menus is unknown."
+  ],
+  "map_categories": [
+    "Strip Clubs",
+    "Nightclubs",
+    "Abandoned",
+    "Activities",
+    "Airports",
+    "Banks",
+    "Barbers",
+    "Bars &amp; Clubs",
+    "Car Dealers",
+    "Car Washes",
+    "Clothing Stores",
+    "Convenience Stores",
+    "EV Chargers",
+    "Electronics",
+    "Fire Stations",
+    "Food &amp; Drink",
+    "Gang Territory",
+    "Garages",
+    "Gas Stations",
+    "Gun Stores",
+    "Gyms",
+    "Hospitals",
+    "Hotels &amp; Motels",
+    "Houses",
+    "Hunting Spots",
+    "Impound Lots",
+    "Industrial",
+    "Jewelry Stores",
+    "Landmarks",
+    "Liquor Stores",
+    "Loan Offices",
+    "Marinas",
+    "Mod Shops",
+    "Offices",
+    "Other",
+    "Pawn Shops",
+    "Pay 'n' Sprays",
+    "Pharmacies",
+    "Police Stations",
+    "Prisons",
+    "Residential",
+    "Restricted Areas",
+    "Safehouses",
+    "Services",
+    "Ships",
+    "Shooting Ranges",
+    "Tattoo Parlors",
+    "Transit Stations",
+    "Transport",
+    "Utilities"
+  ],
+  "collectible_categories": [
+    "Cards: America's Next Top Hooker Trading Cards",
+    "Cards: Backyard Wrestling",
+    "Cards: Delights",
+    "Cards: ED Comics Universe",
+    "Cards: Jack of Hearts",
+    "Cards: Liberty City Penetrators",
+    "Cards: Liberty City Swingers",
+    "Cards: Liberty City Wrath",
+    "Cards: Los Santos Corkers",
+    "Cards: Los Santos Panic",
+    "Cards: Los Santos Pounders",
+    "Cards: NINE1NINE",
+    "Cards: Right Wing: America's Hero",
+    "Cards: The Legends of Ratface",
+    "Cards: Vice City Club de Fútbol",
+    "Cards: Vice City Flamingos",
+    "Cards: Vice City Manatees",
+    "Cards: Vice City Narcos",
+    "Cemeteries",
+    "Discoverables",
+    "Landmarks",
+    "Oddities",
+    "Shipwrecks",
+    "Statues",
+    "Vehicle Finds",
+    "Viewpoints"
+  ],
+  "model_categories": [
+    "Main Characters",
+    "Story Characters",
+    "Animals: Dogs",
+    "Animals: Cats",
+    "Animals: Birds",
+    "Animals: Fish &amp; Sea Life",
+    "Animals: Reptiles &amp; Amphibians",
+    "Animals: Farm",
+    "Animals: Wild",
+    "Police &amp; Uniformed Services",
+    "Emergency Services",
+    "Gangs",
+    "Workers: Shops &amp; Venues",
+    "Workers: Other Jobs",
+    "Beach &amp; Tourists",
+    "Pedestrians: Men",
+    "Pedestrians: Women"
+  ],
+  "vehicle_parts": [
+    {
+      "label": "Rims",
+      "group": 0,
+      "flags": 1
+    },
+    {
+      "label": "Tyres",
+      "group": 0,
+      "flags": 1
+    },
+    {
+      "label": "Rear rims",
+      "group": 0,
+      "flags": 1
+    },
+    {
+      "label": "Rear tyres",
+      "group": 0,
+      "flags": 1
+    },
+    {
+      "label": "Brakediscs",
+      "group": 0,
+      "flags": 1
+    },
+    {
+      "label": "Brakediscs rear",
+      "group": 0,
+      "flags": 1
+    },
+    {
+      "label": "Calipers",
+      "group": 0,
+      "flags": 1
+    },
+    {
+      "label": "Calipers rear",
+      "group": 0,
+      "flags": 1
+    },
+    {
+      "label": "Front rims",
+      "group": 0,
+      "flags": 1
+    },
+    {
+      "label": "Calipers front",
+      "group": 0,
+      "flags": 1
+    },
+    {
+      "label": "Wheels",
+      "group": 0,
+      "flags": 0
+    },
+    {
+      "label": "Spare wheels",
+      "group": 0,
+      "flags": 0
+    },
+    {
+      "label": "Chassis",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Body kit",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Exhaust",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Front bumper",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Roof attachments",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Rear bumper",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Bonnet",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Towing",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Spoiler",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Splitter",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Diffuser",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Skirt splitter",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Bumper front canards",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Roof scoops",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Roof",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Left wing",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Right wing",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Intakes",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Bullbars",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Induction",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Grill",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Sidesteps",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Towhook",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Truckbed accessories",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Truckbed",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Boot",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Drag chute",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Wing mirrors",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Skidplate",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Fuel tank",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Truckbed extras",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Bike mudguard front",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Roof accessories",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Bike handguards",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Sprocket",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Bike forks",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Skirts",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Bike mudguard rear",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Bike windshield",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Bike handlebars",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Aerial mounts",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Bike sumpguard",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Turret",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Aerials",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Bike rear extras",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Boot accessories",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Bumper rear accessories",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Doors rear",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Bonnet catches",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Bike sissybar",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Roof extras",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Bodyshell",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Doors",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Bullbar extras",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Main trim",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Wings",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Bumper front accessories",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Toolbox left",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Toolbox rear",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Sidestep left",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Sidestep rear",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Bike fairing rear",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Doors front",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Arch covers",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Bonnet accessories",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Heli body",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Roof spoiler",
+      "group": 1,
+      "flags": 0
+    },
+    {
+      "label": "Lights roof",
+      "group": 2,
+      "flags": 0
+    },
+    {
+      "label": "Windows",
+      "group": 2,
+      "flags": 0
+    },
+    {
+      "label": "Lights front",
+      "group": 2,
+      "flags": 0
+    },
+    {
+      "label": "Searchlight",
+      "group": 2,
+      "flags": 0
+    },
+    {
+      "label": "Sirens roofbar1",
+      "group": 2,
+      "flags": 0
+    },
+    {
+      "label": "Livery",
+      "group": 3,
+      "flags": 8
+    },
+    {
+      "label": "Badges sticker",
+      "group": 3,
+      "flags": 0
+    },
+    {
+      "label": "Stickers windscreen rear",
+      "group": 3,
+      "flags": 0
+    },
+    {
+      "label": "Stickers bumper rear",
+      "group": 3,
+      "flags": 0
+    },
+    {
+      "label": "Stickers windows side",
+      "group": 3,
+      "flags": 0
+    },
+    {
+      "label": "Badges",
+      "group": 3,
+      "flags": 0
+    },
+    {
+      "label": "Sticker",
+      "group": 3,
+      "flags": 0
+    },
+    {
+      "label": "Stickers windscreen front",
+      "group": 3,
+      "flags": 0
+    },
+    {
+      "label": "Stickers tailgate",
+      "group": 3,
+      "flags": 0
+    },
+    {
+      "label": "Livery truckbed ext",
+      "group": 3,
+      "flags": 0
+    },
+    {
+      "label": "Engine",
+      "group": 4,
+      "flags": 4
+    },
+    {
+      "label": "Suspension",
+      "group": 4,
+      "flags": 4
+    },
+    {
+      "label": "Suspension rear",
+      "group": 4,
+      "flags": 4
+    },
+    {
+      "label": "Suspension front",
+      "group": 4,
+      "flags": 4
+    },
+    {
+      "label": "Brakes",
+      "group": 4,
+      "flags": 4
+    },
+    {
+      "label": "Transmission",
+      "group": 4,
+      "flags": 4
+    },
+    {
+      "label": "Boost",
+      "group": 4,
+      "flags": 4
+    },
+    {
+      "label": "Engine boat",
+      "group": 4,
+      "flags": 0
+    },
+    {
+      "label": "Steering",
+      "group": 5,
+      "flags": 1
+    },
+    {
+      "label": "Radio",
+      "group": 5,
+      "flags": 0
+    },
+    {
+      "label": "Interior rollcage",
+      "group": 5,
+      "flags": 0
+    },
+    {
+      "label": "Interior",
+      "group": 5,
+      "flags": 0
+    },
+    {
+      "label": "Interior accessories",
+      "group": 5,
+      "flags": 0
+    },
+    {
+      "label": "Seats",
+      "group": 5,
+      "flags": 0
+    },
+    {
+      "label": "Interior extras",
+      "group": 5,
+      "flags": 0
+    },
+    {
+      "label": "Cargo",
+      "group": 6,
+      "flags": 0
+    },
+    {
+      "label": "Horn",
+      "group": 6,
+      "flags": 0
+    },
+    {
+      "label": "Rim colour",
+      "group": 0,
+      "flags": 2
+    },
+    {
+      "label": "Rim layout",
+      "group": 0,
+      "flags": 2
+    },
+    {
+      "label": "Rim finish",
+      "group": 0,
+      "flags": 2
+    },
+    {
+      "label": "Paint type",
+      "group": 3,
+      "flags": 10
+    },
+    {
+      "label": "Respray",
+      "group": 3,
+      "flags": 10
+    },
+    {
+      "label": "Body trim",
+      "group": 3,
+      "flags": 10
+    }
+  ],
+  "patterns_and_materials": [
+    "Abstract 80Sgeometric 001",
+    "Abstract 80Sgeometric 002",
+    "Abstract Artcarhalftone 001",
+    "Abstract Artcarhalftone 002",
+    "Abstract Conceptlines 001",
+    "Abstract Destijl 001",
+    "Abstract Fadeconcept 001",
+    "Abstract Geoconcept 002",
+    "Abstract Hippy 001",
+    "Abstract Hippy 002",
+    "Abstract Swiggles 001",
+    "Abstract Terrain 001",
+    "Abstract Tiedye 001",
+    "Abstract Tiedye 002",
+    "Abstract Wiggles 001",
+    "A Layer1 Fill Body Color Fill",
+    "Badwrap Splatter 001",
+    "Brand Sessanta Mono 003",
+    "Brand Sessanta Mono 004",
+    "Brand Sessanta Mono 005",
+    "Camo Arrowsplash 002",
+    "Camo Arrowsplash 003",
+    "Camo Barfstv 001",
+    "Camo Bignessbrush 001",
+    "Camo Bignessbrush 002",
+    "Camo Bignessleaf 001",
+    "Camo Bignessleaf 002",
+    "Camo Bignesstriangle 001",
+    "Camo Bignesstriangle 002",
+    "Camo Digital 002",
+    "Camo Fleck 002",
+    "Camo Fracture 002",
+    "Camo Frliz 001",
+    "Camo Frliz 002",
+    "Camo Geometric 003",
+    "Camo Geometric 004",
+    "Camo Geometric 005",
+    "Camo Geosplash 001",
+    "Camo Geosplash 002",
+    "Camo Guffyleaves 001",
+    "Camo Guffyleaves 002",
+    "Camo Guffyleaves 003",
+    "Camo Kfrlftv 001",
+    "Camo Outlines 001",
+    "Camo Palm 001",
+    "Camo Saki 001",
+    "Camo Sharkcard 001",
+    "Camo Splat 001",
+    "Camo Splat 002",
+    "Camo Splat 003",
+    "Camo Sprayedbark 001",
+    "Camo Sprayedbark 002",
+    "Camo Sprayedfern 001",
+    "Camo Sprayedfern 002",
+    "Camo Sprayedfoiliage 001",
+    "Camo Sprayedfoiliage 002",
+    "Camo Sprayedfoiliage 003",
+    "Camo Sprayedgrasss 001",
+    "Camo Sprayedgrasss 002",
+    "Camo Sprayedhex 001",
+    "Camo Sprayedhex 002",
+    "Camo Sprayedleaves 001",
+    "Camo Sprayedleaves 002",
+    "Camo Sprayedstreak 001",
+    "Camo Sprayedstreak 002",
+    "Camo Sprayed 001",
+    "Camo Sprayed 002",
+    "Camo Sprayed 003",
+    "Camo Sprayed 004",
+    "Camo Strapz 001",
+    "Camo Strapz 003",
+    "Camo Strapz 004",
+    "Camo Yeti 001",
+    "Camo Yeti 002",
+    "Camo Yeti 003",
+    "Dollabling 001",
+    "Graphic Arrowlighting 001",
+    "Graphic Arrowlighting 002",
+    "Graphic Arrowlighting 003",
+    "Graphic Broadbrush 001",
+    "Graphic Broadbrush 002",
+    "Graphic Brokercash 001",
+    "Graphic Brokercash 002",
+    "Graphic Brookerjeans 001",
+    "Graphic Bulletholes 001",
+    "Graphic Bulletholes 002",
+    "Graphic Chequered 001",
+    "Graphic Chinablue 001",
+    "Graphic Chinablue 002",
+    "Graphic Chinablue 003",
+    "Graphic Circuit 001",
+    "Graphic Circuit 002",
+    "Graphic Densebrush 002",
+    "Graphic Easterncircle 001",
+    "Graphic Easterncircle 002",
+    "Graphic Easterndragon 001",
+    "Graphic Easterndragon 002",
+    "Graphic Easternwaves 001",
+    "Graphic Easternwaves 002",
+    "Graphic Flaghearts 001",
+    "Graphic Flaghearts 002",
+    "Graphic Flaghearts 003",
+    "Graphic Flagsplat 001",
+    "Graphic Flagsplat 002",
+    "Graphic Flagsplat 003",
+    "Graphic Flagwear 001",
+    "Graphic Flagwear 002",
+    "Graphic Flagwear 003",
+    "Graphic Flamingo 001",
+    "Graphic Flowerbuds 001",
+    "Graphic Flowerbuds 002",
+    "Graphic Jackofhearts 001",
+    "Graphic Jackofhearts 002",
+    "Graphic Jackofhearts 003",
+    "Graphic Jeans 001",
+    "Graphic Jeans 002",
+    "Graphic Manorgeo 001",
+    "Graphic Manorgeo 002",
+    "Graphic Manorgeo 003",
+    "Graphic Nativeam 001",
+    "Graphic Orange 001",
+    "Graphic Paintbrush 001",
+    "Graphic Paintbrush 003",
+    "Graphic Perseuscrosswing 001",
+    "Graphic Perseuscrosswing 002",
+    "Graphic Perseuscrosswing 003",
+    "Graphic Perseusfigure 001",
+    "Graphic Perseusfigure 002",
+    "Graphic Perseusfigure 003",
+    "Graphic Perseusfigure 004",
+    "Graphic Perseusshield 001",
+    "Graphic Perseusshield 002",
+    "Graphic Plaidflat 001",
+    "Graphic Plaidflat 002",
+    "Graphic Rivetpatches 001",
+    "Graphic Rivetpatches 002",
+    "Graphic Rivetpatches 003",
+    "Graphic Rivets 001",
+    "Graphic Rivets 002",
+    "Graphic Rivets 003",
+    "Graphic Sakura 001",
+    "Graphic Skulls 002",
+    "Graphic Slashchain 001",
+    "Graphic Slashchain 004",
+    "Graphic Starsnstripes 001",
+    "Graphic Star 001",
+    "Graphic Star 002",
+    "Graphic Star 003",
+    "Graphic Tribal 003",
+    "Graphic Trickster 001",
+    "Graphic Trickster 002",
+    "Graphic Tropicalguns 001",
+    "Graphic Tropicalguns 002",
+    "Graphic Tropicalguns 003",
+    "Graphic Tropical 001",
+    "Graphic Tropical 002",
+    "Graphic Udermilken 001",
+    "Graphic Watercolorfolowers 001",
+    "Hotrod Flamescatter 001",
+    "Hotrod Flame 001",
+    "Hotrod Flame 002",
+    "Hotrod Hearts 001",
+    "Hotrod Hearts 002",
+    "Hotrod Hearts 003",
+    "Hunter Arid 02",
+    "Hunter Arid 03",
+    "Hunter Dark 01",
+    "Hunter Dark 03",
+    "Hunter Dusk2 01",
+    "Hunter Dusk2 03",
+    "Hunter Dusk 01",
+    "Hunter Dusk 02",
+    "Hunter Dusk 03",
+    "Hunter Fall 01",
+    "Hunter Fall 02",
+    "Hunter Fall 03",
+    "Hunter Foliage 01",
+    "Hunter Foliage 02",
+    "Hunter Foliage 03",
+    "Hunter Fuschia 01",
+    "Hunter Fuschia 02",
+    "Hunter Highland 01",
+    "Hunter Highland 02",
+    "Hunter Highland 03",
+    "Hunter Lush 01",
+    "Hunter Lush 02",
+    "Hunter Lush 03",
+    "Hunter Mist 01",
+    "Hunter Mist 02",
+    "Hunter Mist 03",
+    "Hunter Orangedark 01",
+    "Hunter Orangedark 02",
+    "Hunter Orangedark 03",
+    "Hunter Orangenight 01",
+    "Hunter Orangenight 03",
+    "Hunter Orange 01",
+    "Hunter Orange 02",
+    "Hunter Orange 03",
+    "Hunter Pink 01",
+    "Hunter Pink 02",
+    "Hunter Pink 03",
+    "Hunter Redfall 01",
+    "Hunter Redfall 02",
+    "Hunter Redfall 03",
+    "Hunter Rednight 01",
+    "Hunter Rednight 02",
+    "Hunter Rednight 03",
+    "Hunter Scrub 01",
+    "Hunter Scrub 02",
+    "Hunter Scrub 03",
+    "Hunter Subalpine 01",
+    "Hunter Subalpine 03",
+    "Hunter Tropical 01",
+    "Hunter Tropical 02",
+    "Hunter Tropical 03",
+    "Hunter Tundra 01",
+    "Hunter Tundra 02",
+    "Hunter Tundra 03",
+    "Hunter Winter 01",
+    "Hunter Winter 02",
+    "Hunter Winter 03",
+    "Hunt 3Color 002",
+    "Lowrider Chequred 001",
+    "Lowrider Chequred 002",
+    "Lowrider Chequred 003",
+    "Lowrider Flameskull 001",
+    "Lowrider Flameskull 002",
+    "Lowrider Flowerlace 001",
+    "Lowrider Sugarskull 001",
+    "Lowrider Tribaldisk 001",
+    "Lowrider Tribaldisk 002",
+    "Lowrider Tribalflame 001",
+    "Lowrider Tribalflame 002",
+    "Lowrider Tribalflame 003",
+    "Lowrider Triballace 001",
+    "Lowrider Triballace 002",
+    "Lowrider Tribalshapes 001",
+    "Lowrider Tribalshapes 002",
+    "Lowrider Webflame 001",
+    "Lowrider Webflame 002",
+    "Lowrider Webflame 003",
+    "Muscle Armor 001",
+    "Muscle Flag2 002",
+    "Muscle Flag 001",
+    "Muscle Flag 002",
+    "Muscle Flag 003",
+    "Offroad Splashes 001",
+    "Offroad Tread 001",
+    "Offroad Tread 002",
+    "Offroad Tread 004",
+    "Smokeflames 002",
+    "Street Skulls 002",
+    "Street Skulls 003",
+    "Xpaintspray 001",
+    "Xvandal 001",
+    "Xvandal 002",
+    "Xvandal 003",
+    "X L1 Fill Chrome Bright Blue",
+    "X L1 Fill Flip Racing Green",
+    "Gloss Heavy Peel",
+    "Metal Brushed Matte",
+    "Raw",
+    "Bad Brush Gloss",
+    "Bad Brush Matte",
+    "Bad Brush Satin",
+    "Bad Rust Gloss",
+    "Bad Rust Matte",
+    "Bad Rust Satin",
+    "Bad Spray Gloss",
+    "Bad Spray Matte",
+    "Bad Spray Satin",
+    "Pop Ior01",
+    "Pop Ior02",
+    "Pop Ior03",
+    "Pop Ior04",
+    "Pop Ior05",
+    "Pop Ior06",
+    "Pop Ior07",
+    "Pop Ior08",
+    "Pop Ior09",
+    "Pop Ior10"
+  ]
+}

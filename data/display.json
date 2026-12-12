@@ -1,0 +1,824 @@
+{
+  "source_sha256": "c4024da2a8e6e1958fb61c83de31e1427ddce7d9740f81f20db515cd6a8dccf0",
+  "notes": [
+    "Static display metadata only. The labels, IDs, resource names and numbers are literal data.",
+    "The two button groups start with R3 and D-pad Right. Their use as menu-opening choices is inferred.",
+    "The icon interpretation is inferred from repeated IDs in menu rows. Matching is case-sensitive here.",
+    "HUD bounds appear to be x, y, width and height. Count, kind and value retain numbers of uncertain meaning.",
+    "Font slots retain nulls and repeats. Selection order, filter assignments and rendering are unverified.",
+    "Resource references identify external content. This file contains no graphics or font binaries."
+  ],
+  "button_choices": [
+    [
+      "R3",
+      "R1",
+      "R2",
+      "Square",
+      "Triangle"
+    ],
+    [
+      "D-pad Right",
+      "D-pad Left",
+      "D-pad Up",
+      "D-pad Down",
+      "L1",
+      "L2",
+      "L3"
+    ]
+  ],
+  "icon_hashes": {
+    "Abilities": "0x9705a34b",
+    "All objects": "0xde0c42fe",
+    "Body, look, sound": "0x0985827f",
+    "Camera": "0x6b01ea3b",
+    "Clear area": "0x8b2c8eaf",
+    "Face, scenarios, voice": "0xd8168ea8",
+    "Favourite objects": "0x00df3c93",
+    "Funny car": "0x5bdc4243",
+    "Gun modes and aim": "0xa55522db",
+    "More particles": "0x4a9bc367",
+    "Movement & height": "0x7c030a11",
+    "Outfit presets": "0x3ac2abe4",
+    "Peds & animals": "0xaee1aee3",
+    "Pick model (Model Changer list)": "0xde0c42fe",
+    "Spawn and attackers": "0x8bd7c8fb",
+    "Teleport to vehicles": "0x682549aa",
+    "Traffic": "0x7cdd0595",
+    "Walk on water / air, flight": "0x43353601",
+    "View & Camera": "0x6b01ea3b",
+    "Screen Effects": "0x0334bb5e",
+    "Radio Menu": "0x38508032",
+    "Game Mods Menu": "0x4022e8bc",
+    "TV Menu": "0x0334bb5e",
+    "Consumables Menu": "0x881d1193",
+    "Food": "0x881d1193",
+    "Drinks": "0x7602fcd1",
+    "Medical & armor": "0x41588838",
+    "Other": "0x1f05e3a1",
+    "Weapon Editor (held gun)": "0x4c61354b",
+    "Type model name": "0xd8168ea8",
+    "Type object name": "0xd8168ea8",
+    "Type ped / animal name": "0xd8168ea8",
+    "Type weapon name for guards": "0xd8168ea8",
+    "Type your name": "0xd8168ea8",
+    "Type animation (dict clip)": "0xd8168ea8",
+    "Type facial animation (dict clip)": "0xd8168ea8",
+    "Type weapon name": "0xd8168ea8",
+    "Spawn by name (type it)": "0xd8168ea8",
+    "Spawn Entity Into World": "0xe698271c",
+    "Manage Entity Database": "0xde0c42fe",
+    "Remove Entities": "0x8b2c8eaf",
+    "Extras": "0xb0ef0394",
+    "Settings": "0x4c61354b",
+    "Manual Placement": "0x9620a21d",
+    "Spawn": "0xa23926b0",
+    "Spawn Vehicle": "0xa23926b0",
+    "Spawn Options Menu": "0x4c61354b",
+    "Paint": "0x40523e2e",
+    "Customize": "0xe1f3e020",
+    "Handling": "0xc157988e",
+    "Zone 1 (body)": "0x850dc90e",
+    "Zone 3": "0x850dc90e",
+    "Zone 5": "0x850dc90e",
+    "Screen effects": "0x0334bb5e",
+    "Camera & grading": "0x6b01ea3b",
+    "Fog & haze": "0xc2e82c2c",
+    "Post Effects Camera Menu": "0x6b01ea3b",
+    "Time Menu": "0xfcb21626",
+    "Water Menu": "0x00cdc49a",
+    "Outfit Changer": "0x3b82b0c7",
+    "Preview": "0x7bd4d3d4",
+    "Notification Menu": "0xd8168ea8",
+    "ESP": "0x9620a21d",
+    "Header font": "0x850dc90e",
+    "Footer font": "0x850dc90e",
+    "Options font": "0x850dc90e",
+    "Sounds": "0x38508032",
+    "Textures": "0xb6f927e2",
+    "Personal vehicles": "0xf39ff664",
+    "Places": "0x21eb8bdf",
+    "Secrets": "0x541fd688",
+    "Weather Menu": "0x6f6326bb",
+    "Model Changer": "0xaee1aee3",
+    "Blips": "0xda8ec24d",
+    "Images": "0xa4b32d50",
+    "Animated": "0x167c1e61",
+    "Sub Menu": "0x1f05e3a1",
+    "Animations (play on bodyguards)": "0x5fd0bcd5",
+    "Stance & wheels": "0x21c1c7f0",
+    "Wheel design (Customize)": "0xe1f3e020",
+    "UFO effects": "0x241541b7",
+    "Alien & UFO": "0x241541b7",
+    "Their ready outfits": "0x0985827f",
+    "VI-Patches Menu": "0x4c3c49d5",
+    "Settings (Open menu: left / right button)": "0x4c61354b",
+    "GUI: 8 looks (Serendipity, Moon, PS3 menus...)": "0x0334bb5e",
+    "Radio Menu (new submenus)": "0x38508032"
+  },
+  "hud": [
+    {
+      "name": "blip_emoji_relationship_inc_negative",
+      "class": "general.hud.animations.BlipEmojiRelationshipNegative",
+      "image": null,
+      "count": 69,
+      "image_width": 0,
+      "image_height": 0,
+      "kind": 0,
+      "value": 0.0,
+      "bounds": [
+        -10.399999618530273,
+        -24.299999237060547,
+        107.5,
+        85.62000274658203
+      ]
+    },
+    {
+      "name": "blip_emoji_relationship_inc_positive",
+      "class": "general.hud.animations.BlipEmojiRelationshipPositive",
+      "image": null,
+      "count": 51,
+      "image_width": 0,
+      "image_height": 0,
+      "kind": 0,
+      "value": 0.0,
+      "bounds": [
+        7.619999885559082,
+        2.4600000381469727,
+        86.11000061035156,
+        60.0099983215332
+      ]
+    },
+    {
+      "name": "BLIP_EMOJI_RELATIONSHIP_INC_VERY_NEGATIVE_ANIMATED",
+      "class": "general.hud.animations.BlipEmojiRelationshipVeryNegative",
+      "image": null,
+      "count": 185,
+      "image_width": 0,
+      "image_height": 0,
+      "kind": 0,
+      "value": 0.0,
+      "bounds": [
+        -9.760000228881836,
+        -26.100000381469727,
+        112.43000030517578,
+        90.11000061035156
+      ]
+    },
+    {
+      "name": "BLIP_EMOJI_RELATIONSHIP_INC_VERY_POSITIVE_ANIMATED",
+      "class": "general.hud.animations.BlipEmojiRelationshipVeryPositive",
+      "image": null,
+      "count": 208,
+      "image_width": 0,
+      "image_height": 0,
+      "kind": 0,
+      "value": 0.0,
+      "bounds": [
+        -11.399999618530273,
+        -71.97000122070312,
+        109.25,
+        135.22000122070312
+      ]
+    },
+    {
+      "name": "BLIP_EMOJI_TEMPERAMENT_IRREDEEMABLE_TICKER",
+      "class": "general.hud.animations.BlipEmojiTemperamentIrredeemableTicker",
+      "image": null,
+      "count": 120,
+      "image_width": 0,
+      "image_height": 0,
+      "kind": 0,
+      "value": 0.0,
+      "bounds": [
+        -0.11999999731779099,
+        -5.050000190734863,
+        85.08999633789062,
+        58.939998626708984
+      ]
+    },
+    {
+      "name": "blip_emoji_temperament_negative",
+      "class": "general.hud.animations.BlipEmojiTemperamentNegative",
+      "image": null,
+      "count": 120,
+      "image_width": 0,
+      "image_height": 0,
+      "kind": 0,
+      "value": 0.0,
+      "bounds": [
+        -2.1500000953674316,
+        -2.6500000953674316,
+        83.48999786376953,
+        56.58000183105469
+      ]
+    },
+    {
+      "name": "blip_emoji_temperament_positive",
+      "class": "general.hud.animations.BlipEmojiTemperamentPositive",
+      "image": null,
+      "count": 120,
+      "image_width": 0,
+      "image_height": 0,
+      "kind": 0,
+      "value": 0.0,
+      "bounds": [
+        -24.700000762939453,
+        -19.790000915527344,
+        77.97000122070312,
+        73.58000183105469
+      ]
+    },
+    {
+      "name": "BLIP_EMOJI_TEMPERAMENT_SMALL_NEGATIVE",
+      "class": "general.hud.animations.BlipEmojiTemperamentSmallNegative",
+      "image": null,
+      "count": 120,
+      "image_width": 0,
+      "image_height": 0,
+      "kind": 0,
+      "value": 0.0,
+      "bounds": [
+        1.0499999523162842,
+        -0.18000000715255737,
+        52.77000045776367,
+        54.31999969482422
+      ]
+    },
+    {
+      "name": "blip_emoji_temperament_very_negative",
+      "class": "general.hud.animations.BlipEmojiTemperamentVeryNegative",
+      "image": null,
+      "count": 117,
+      "image_width": 0,
+      "image_height": 0,
+      "kind": 0,
+      "value": 0.0,
+      "bounds": [
+        0.2199999988079071,
+        -0.5,
+        81.2300033569336,
+        55.2400016784668
+      ]
+    },
+    {
+      "name": "blip_emoji_temperament_very_positive",
+      "class": "general.hud.animations.BlipEmojiTemperamentVeryPositive",
+      "image": null,
+      "count": 180,
+      "image_width": 0,
+      "image_height": 0,
+      "kind": 0,
+      "value": 0.0,
+      "bounds": [
+        -15.979999542236328,
+        -6.900000095367432,
+        100.18000030517578,
+        78.1500015258789
+      ]
+    },
+    {
+      "name": "AIAssistant",
+      "class": "general.hud.AIAssistant_VIEW",
+      "image": null,
+      "count": 50,
+      "image_width": 0,
+      "image_height": 0,
+      "kind": 0,
+      "value": 0.0,
+      "bounds": [
+        -128.0,
+        -128.0,
+        256.0,
+        256.0
+      ]
+    },
+    {
+      "name": "InputIconTarget",
+      "class": "rockstar.input_icons.InputIconTarget_TARGET_RING",
+      "image": null,
+      "count": 201,
+      "image_width": 0,
+      "image_height": 0,
+      "kind": 0,
+      "value": 0.0,
+      "bounds": [
+        -55.0,
+        -55.0,
+        110.0999984741211,
+        110.0999984741211
+      ]
+    },
+    {
+      "name": "InputIconV2",
+      "class": "rockstar.input_icons.InputIconV2",
+      "image": null,
+      "count": 201,
+      "image_width": 0,
+      "image_height": 0,
+      "kind": 0,
+      "value": 0.0,
+      "bounds": [
+        -68.0,
+        -68.0,
+        200.0,
+        200.0
+      ]
+    },
+    {
+      "name": "MissionCompleteStinger",
+      "class": "general.hud.MissionCompleteStinger_VIEW",
+      "image": null,
+      "count": 139,
+      "image_width": 0,
+      "image_height": 0,
+      "kind": 0,
+      "value": 0.0,
+      "bounds": [
+        -123.5999984741211,
+        -108.69999694824219,
+        181.1999969482422,
+        188.0
+      ]
+    },
+    {
+      "name": "RelationshipComp",
+      "class": "general.hud.RelationshipComp_VIEW",
+      "image": null,
+      "count": 169,
+      "image_width": 0,
+      "image_height": 0,
+      "kind": 0,
+      "value": 0.0,
+      "bounds": [
+        -62.849998474121094,
+        -21.149999618530273,
+        137.6999969482422,
+        78.72000122070312
+      ]
+    },
+    {
+      "name": "RelationshipFeedAnimation0",
+      "class": "general.hud.animations.RelationshipFeedAnimation0",
+      "image": null,
+      "count": 128,
+      "image_width": 0,
+      "image_height": 0,
+      "kind": 0,
+      "value": 0.0,
+      "bounds": [
+        -25.350000381469727,
+        -27.100000381469727,
+        80.12999725341797,
+        91.6500015258789
+      ]
+    },
+    {
+      "name": "RelationshipFeedAnimation1",
+      "class": "general.hud.animations.RelationshipFeedAnimation1",
+      "image": null,
+      "count": 128,
+      "image_width": 0,
+      "image_height": 0,
+      "kind": 0,
+      "value": 0.0,
+      "bounds": [
+        -3.0999999046325684,
+        -1.75,
+        60.650001525878906,
+        57.54999923706055
+      ]
+    },
+    {
+      "name": "RelationshipFeedAnimation2",
+      "class": "general.hud.animations.RelationshipFeedAnimation2",
+      "image": null,
+      "count": 128,
+      "image_width": 0,
+      "image_height": 0,
+      "kind": 0,
+      "value": 0.0,
+      "bounds": [
+        -40.369998931884766,
+        -91.1500015258789,
+        187.52000427246094,
+        191.83999633789062
+      ]
+    },
+    {
+      "name": "RelationshipFeedAnimation3",
+      "class": "general.hud.animations.RelationshipFeedAnimation3",
+      "image": null,
+      "count": 128,
+      "image_width": 0,
+      "image_height": 0,
+      "kind": 0,
+      "value": 0.0,
+      "bounds": [
+        1.2999999523162842,
+        -3.5,
+        52.84000015258789,
+        63.84000015258789
+      ]
+    },
+    {
+      "name": "ReticleAuto",
+      "class": "general.hud.Reticle_ReticleAuto",
+      "image": null,
+      "count": 256,
+      "image_width": 0,
+      "image_height": 0,
+      "kind": 0,
+      "value": 0.0,
+      "bounds": [
+        -115.5,
+        -115.5,
+        231.0,
+        231.0
+      ]
+    },
+    {
+      "name": "ReticleAutoInaccurate",
+      "class": "general.hud.Reticle_ReticleAutoInaccurate",
+      "image": null,
+      "count": 256,
+      "image_width": 0,
+      "image_height": 0,
+      "kind": 0,
+      "value": 0.0,
+      "bounds": [
+        -115.75,
+        -115.75,
+        231.5,
+        231.5
+      ]
+    },
+    {
+      "name": "ReticleDot",
+      "class": "general.hud.Reticle_ReticleDot",
+      "image": null,
+      "count": 29,
+      "image_width": 0,
+      "image_height": 0,
+      "kind": 0,
+      "value": 0.0,
+      "bounds": [
+        -22.5,
+        -22.5,
+        45.0,
+        45.0
+      ]
+    },
+    {
+      "name": "ReticleGrenadeLauncher",
+      "class": "general.hud.Reticle_ReticleGrenadeLauncher",
+      "image": null,
+      "count": 256,
+      "image_width": 0,
+      "image_height": 0,
+      "kind": 0,
+      "value": 0.0,
+      "bounds": [
+        -118.9000015258789,
+        -121.0,
+        237.8000030517578,
+        235.10000610351562
+      ]
+    },
+    {
+      "name": "ReticlePistol",
+      "class": "general.hud.Reticle_ReticlePistol",
+      "image": null,
+      "count": 256,
+      "image_width": 0,
+      "image_height": 0,
+      "kind": 0,
+      "value": 0.0,
+      "bounds": [
+        -117.94999694824219,
+        -22.5,
+        235.89999389648438,
+        140.64999389648438
+      ]
+    },
+    {
+      "name": "ReticleRocketLauncher",
+      "class": "general.hud.Reticle_ReticleRocketLauncher",
+      "image": null,
+      "count": 29,
+      "image_width": 0,
+      "image_height": 0,
+      "kind": 0,
+      "value": 0.0,
+      "bounds": [
+        -360.54998779296875,
+        -359.8999938964844,
+        722.7999877929688,
+        721.7000122070312
+      ]
+    },
+    {
+      "name": "ReticleShotgun",
+      "class": "general.hud.Reticle_ReticleShotgun",
+      "image": null,
+      "count": 256,
+      "image_width": 0,
+      "image_height": 0,
+      "kind": 0,
+      "value": 0.0,
+      "bounds": [
+        -129.42999267578125,
+        -43.27000045776367,
+        258.8599853515625,
+        86.44999694824219
+      ]
+    },
+    {
+      "name": "ReticleSimple",
+      "class": "general.hud.Reticle_ReticleSimple",
+      "image": null,
+      "count": 256,
+      "image_width": 0,
+      "image_height": 0,
+      "kind": 0,
+      "value": 0.0,
+      "bounds": [
+        -250.0,
+        -250.0,
+        500.04998779296875,
+        500.0
+      ]
+    },
+    {
+      "name": "ReticleSimpleShotgun",
+      "class": "general.hud.Reticle_ReticleSimpleShotgun",
+      "image": null,
+      "count": 256,
+      "image_width": 0,
+      "image_height": 0,
+      "kind": 0,
+      "value": 0.0,
+      "bounds": [
+        -129.49000549316406,
+        -129.5,
+        259.0,
+        259.0
+      ]
+    },
+    {
+      "name": "ReticleSniper",
+      "class": "general.hud.Reticle_ReticleSniper",
+      "image": null,
+      "count": 7,
+      "image_width": 0,
+      "image_height": 0,
+      "kind": 0,
+      "value": 0.0,
+      "bounds": [
+        -22.5,
+        -22.5,
+        45.0,
+        45.0
+      ]
+    },
+    {
+      "name": "ReticleSportBall",
+      "class": "general.hud.Reticle_ReticleSportBall",
+      "image": null,
+      "count": 256,
+      "image_width": 0,
+      "image_height": 0,
+      "kind": 0,
+      "value": 0.0,
+      "bounds": [
+        -75.0,
+        -75.0,
+        150.0,
+        150.0
+      ]
+    },
+    {
+      "name": "ReticleVehicleRocketLauncher",
+      "class": "general.hud.Reticle_ReticleVehicleRocketLauncher",
+      "image": null,
+      "count": 29,
+      "image_width": 0,
+      "image_height": 0,
+      "kind": 0,
+      "value": 0.0,
+      "bounds": [
+        -38.150001525878906,
+        -37.95000076293945,
+        75.5,
+        76.0999984741211
+      ]
+    },
+    {
+      "name": "TemperamentComp",
+      "class": "general.hud.TemperamentComp_VIEW",
+      "image": null,
+      "count": 183,
+      "image_width": 0,
+      "image_height": 0,
+      "kind": 0,
+      "value": 0.0,
+      "bounds": [
+        -33.15999984741211,
+        -12.680000305175781,
+        123.62000274658203,
+        88.7300033569336
+      ]
+    },
+    {
+      "name": "Threat",
+      "class": "general.hud.Threat",
+      "image": null,
+      "count": 50,
+      "image_width": 0,
+      "image_height": 0,
+      "kind": 0,
+      "value": 0.0,
+      "bounds": [
+        836.0,
+        -155.0,
+        869.0,
+        310.0
+      ]
+    },
+    {
+      "name": "WantedStar",
+      "class": "general.hud.WantedStar",
+      "image": null,
+      "count": 3,
+      "image_width": 0,
+      "image_height": 0,
+      "kind": 0,
+      "value": 0.0,
+      "bounds": [
+        -68.0,
+        -67.0,
+        135.0,
+        130.0
+      ]
+    },
+    {
+      "name": "busy_spinner",
+      "class": null,
+      "image": "img://6413636497244849068/1192230420",
+      "count": 0,
+      "image_width": 64,
+      "image_height": 64,
+      "kind": 1,
+      "value": 1.600000023841858,
+      "bounds": [
+        -32.0,
+        -32.0,
+        64.0,
+        64.0
+      ]
+    },
+    {
+      "name": "alert_halo_pulse",
+      "class": null,
+      "image": "img://8486224716504694811/-1017111206",
+      "count": 0,
+      "image_width": 48,
+      "image_height": 48,
+      "kind": 2,
+      "value": 1.100000023841858,
+      "bounds": [
+        -24.0,
+        -24.0,
+        48.0,
+        48.0
+      ]
+    }
+  ],
+  "image_references": [
+    "img://8486224716504694811/-2089682202",
+    "img://8486224716504694811/-2089682202",
+    "img://8486224716504694811/-1218088854",
+    "img://8486224716504694811/59257064",
+    "img://-523501708138004287/1377970515:0,0,224,4",
+    "img://-7516685272691561867/-1686559392",
+    "img://-7516685272691561867/65683156"
+  ],
+  "color_transform_fields": [
+    "redMultiplier",
+    "greenMultiplier",
+    "blueMultiplier",
+    "alphaMultiplier",
+    "redOffset",
+    "greenOffset",
+    "blueOffset",
+    "alphaOffset"
+  ],
+  "filter_slots": [
+    {
+      "class": "flash.filters.DropShadowFilter",
+      "args": [
+        3.0,
+        45.0,
+        0.0,
+        0.75,
+        7.0,
+        7.0,
+        1.2,
+        2.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "class": "flash.filters.GlowFilter",
+      "args": [
+        37119.0,
+        0.9,
+        32.0,
+        32.0,
+        1.6,
+        2.0,
+        0.0,
+        1.0
+      ]
+    },
+    null,
+    {
+      "class": "flash.filters.GlowFilter",
+      "args": [
+        0.0,
+        1.0,
+        4.0,
+        4.0,
+        6.0,
+        2.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "class": "flash.filters.GlowFilter",
+      "args": [
+        16722902.0,
+        1.0,
+        28.0,
+        28.0,
+        3.0,
+        2.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "font_slots": [
+    "gta_art_deco_gamer_condensed_bold",
+    null,
+    null,
+    null,
+    null,
+    "gta_art_deco_regular",
+    "gta_art_deco_bold",
+    "robin_pro_bold",
+    "robin_pro_regular",
+    "gta_art_deco_condensed_heavy",
+    "gta_art_deco_regular_monospaced",
+    "gta_art_deco_condensed_bold_monospaced",
+    "pricedown",
+    null,
+    "futura_book",
+    "machine_pro",
+    "gta_subtract",
+    "gta_art_deco_currency_condensed_bold",
+    "pricedown_italic",
+    "rage_italic",
+    "gta_art_deco_regular",
+    "gta_art_deco_regular",
+    "gta_art_deco_bold",
+    "gta_art_deco_condensed_bold"
+  ],
+  "browser_controls": [
+    [
+      "Close",
+      "Back",
+      "Reload",
+      "Keyboard"
+    ],
+    [
+      "Back",
+      "Home",
+      "Reload",
+      "Address"
+    ]
+  ],
+  "player_labels": [
+    "Station",
+    "Track",
+    "Artist",
+    "Time",
+    "Controls",
+    "Stations & songs",
+    "Options",
+    "AirPlay",
+    "Leonida Player"
+  ]
+}

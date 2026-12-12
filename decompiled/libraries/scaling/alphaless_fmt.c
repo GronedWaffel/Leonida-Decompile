@@ -1,0 +1,75 @@
+/* Static decompilation of LeonidaLoader_v0.6.elf. Types and names may be inferred. */
+
+undefined8 alphaless_fmt(undefined4 param_1)
+
+{
+  switch(param_1) {
+  case 0x19:
+  case 0x1a:
+    return 2;
+  case 0x1b:
+  case 0x1c:
+    return 3;
+  default:
+    return 0xffffffff;
+  case 0x21:
+    return 0;
+  case 0x38:
+    return 8;
+  case 0x4e:
+    return 4;
+  case 0x4f:
+    return 5;
+  case 0x50:
+  case 0x51:
+    return 0x3c;
+  case 0x52:
+  case 0x53:
+    return 0x46;
+  case 0x54:
+  case 0x55:
+    return 0x42;
+  case 0x56:
+  case 0x57:
+    return 0x3e;
+  case 0x58:
+  case 0x59:
+    return 0x40;
+  case 0x5a:
+  case 0x5b:
+    return 0x44;
+  case 0x5c:
+  case 0x5d:
+    return 0x2d;
+  case 0x5e:
+  case 0x5f:
+    return 0x2f;
+  case 0x60:
+  case 0x61:
+    return 0x31;
+  case 0x68:
+  case 0x69:
+    return 0x23;
+  case 0x6a:
+  case 0x6b:
+    return 0x3a;
+  case 0x6d:
+  case 0x6e:
+    return 0x1e;
+  case 0x6f:
+    return 0x47;
+  case 0x70:
+  case 0x71:
+    return 0x4d;
+  case 0xa0:
+  case 0xa1:
+    return 0x87;
+  case 0xa2:
+  case 0xa3:
+    return 0x4b;
+  case 0xe1:
+  case 0xe2:
+    return 0x89;
+  }
+}
+

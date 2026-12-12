@@ -1,0 +1,90 @@
+/* Static decompilation of LeonidaLoader_v0.6.elf. Types and names may be inferred. */
+
+void ff_h264_luma_dc_dequant_idct_16_c(int *param_1,int *param_2,int param_3)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  int iVar5;
+  int iVar6;
+  int iVar7;
+  int iVar8;
+  int iVar9;
+  int iVar10;
+  int iVar11;
+  int iVar12;
+  int iVar13;
+  int iVar14;
+  int iVar15;
+  int iVar16;
+  int iVar17;
+  
+  iVar13 = param_2[1] + *param_2;
+  iVar1 = *param_2 - param_2[1];
+  iVar6 = param_2[2] - param_2[3];
+  iVar11 = param_2[3] + param_2[2];
+  iVar16 = iVar11 + iVar13;
+  iVar13 = iVar13 - iVar11;
+  iVar12 = iVar1 - iVar6;
+  iVar6 = iVar6 + iVar1;
+  iVar1 = param_2[5] + param_2[4];
+  iVar11 = param_2[4] - param_2[5];
+  iVar7 = param_2[6] - param_2[7];
+  iVar14 = param_2[7] + param_2[6];
+  iVar2 = iVar14 + iVar1;
+  iVar1 = iVar1 - iVar14;
+  iVar3 = iVar11 - iVar7;
+  iVar7 = iVar7 + iVar11;
+  iVar11 = param_2[9] + param_2[8];
+  iVar14 = param_2[8] - param_2[9];
+  iVar17 = param_2[10] - param_2[0xb];
+  iVar8 = param_2[0xb] + param_2[10];
+  iVar4 = iVar14 - iVar17;
+  iVar17 = iVar17 + iVar14;
+  iVar15 = iVar8 + iVar11;
+  iVar11 = iVar11 - iVar8;
+  iVar14 = param_2[0xd] + param_2[0xc];
+  iVar8 = param_2[0xc] - param_2[0xd];
+  iVar10 = param_2[0xe] - param_2[0xf];
+  iVar9 = param_2[0xf] + param_2[0xe];
+  iVar5 = iVar9 + iVar14;
+  iVar14 = iVar14 - iVar9;
+  iVar9 = iVar8 - iVar10;
+  iVar10 = iVar10 + iVar8;
+  iVar8 = iVar15 + iVar16;
+  iVar16 = iVar16 - iVar15;
+  iVar15 = iVar2 - iVar5;
+  iVar5 = iVar5 + iVar2;
+  iVar2 = iVar1 - iVar14;
+  iVar14 = iVar14 + iVar1;
+  *param_1 = (iVar5 + iVar8) * param_3 + 0x80 >> 8;
+  param_1[0x10] = (iVar15 + iVar16) * param_3 + 0x80 >> 8;
+  param_1[0x40] = (iVar16 - iVar15) * param_3 + 0x80 >> 8;
+  param_1[0x50] = (iVar8 - iVar5) * param_3 + 0x80 >> 8;
+  iVar1 = iVar11 + iVar13;
+  iVar13 = iVar13 - iVar11;
+  param_1[0x20] = (iVar14 + iVar1) * param_3 + 0x80 >> 8;
+  param_1[0x30] = (iVar2 + iVar13) * param_3 + 0x80 >> 8;
+  param_1[0x60] = (iVar13 - iVar2) * param_3 + 0x80 >> 8;
+  param_1[0x70] = (iVar1 - iVar14) * param_3 + 0x80 >> 8;
+  iVar13 = iVar4 + iVar12;
+  iVar12 = iVar12 - iVar4;
+  iVar1 = iVar3 - iVar9;
+  iVar9 = iVar9 + iVar3;
+  param_1[0x80] = (iVar9 + iVar13) * param_3 + 0x80 >> 8;
+  param_1[0x90] = (iVar1 + iVar12) * param_3 + 0x80 >> 8;
+  param_1[0xc0] = (iVar12 - iVar1) * param_3 + 0x80 >> 8;
+  param_1[0xd0] = (iVar13 - iVar9) * param_3 + 0x80 >> 8;
+  iVar13 = iVar17 + iVar6;
+  iVar6 = iVar6 - iVar17;
+  iVar1 = iVar7 - iVar10;
+  iVar10 = iVar10 + iVar7;
+  param_1[0xa0] = (iVar10 + iVar13) * param_3 + 0x80 >> 8;
+  param_1[0xb0] = (iVar1 + iVar6) * param_3 + 0x80 >> 8;
+  param_1[0xe0] = (iVar6 - iVar1) * param_3 + 0x80 >> 8;
+  param_1[0xf0] = (iVar13 - iVar10) * param_3 + 0x80 >> 8;
+  return;
+}
+

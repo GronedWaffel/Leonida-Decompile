@@ -1,0 +1,27 @@
+/* Static decompilation of LeonidaLoader_v0.6.elf. Types and names may be inferred. */
+
+void put_h264_qpel4_mc21_10_c(long *param_1,undefined8 param_2,long param_3)
+
+{
+  ulong uStack_e8;
+  ulong uStack_e0;
+  ulong uStack_d8;
+  ulong uStack_d0;
+  ulong uStack_c8;
+  ulong uStack_c0;
+  ulong uStack_b8;
+  ulong uStack_b0;
+  undefined1 auStack_a8 [144];
+  
+  put_h264_qpel4_h_lowpass_10(&uStack_c8,param_2,8,param_3);
+  put_h264_qpel4_hv_lowpass_10(&uStack_e8,auStack_a8,param_2,8,param_3);
+  *param_1 = (uStack_e8 | uStack_c8) - ((uStack_e8 ^ uStack_c8) >> 1 & 0x7fff7fff7fff7fff);
+  *(ulong *)((long)param_1 + param_3) =
+       (uStack_e0 | uStack_c0) - ((uStack_e0 ^ uStack_c0) >> 1 & 0x7fff7fff7fff7fff);
+  *(ulong *)((long)param_1 + param_3 * 2) =
+       (uStack_d8 | uStack_b8) - ((uStack_d8 ^ uStack_b8) >> 1 & 0x7fff7fff7fff7fff);
+  *(ulong *)((long)param_1 + param_3 * 3) =
+       (uStack_d0 | uStack_b0) - ((uStack_d0 ^ uStack_b0) >> 1 & 0x7fff7fff7fff7fff);
+  return;
+}
+

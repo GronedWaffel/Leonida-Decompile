@@ -1,0 +1,174 @@
+/* Static decompilation of LeonidaLoader_v0.6.elf. Types and names may be inferred. */
+
+void pred8x8l_down_right_10_c(undefined2 *param_1,int param_2,int param_3,ulong param_4)
+
+{
+  ushort uVar1;
+  ushort uVar2;
+  ushort uVar3;
+  ushort uVar4;
+  ushort uVar5;
+  ushort uVar6;
+  ushort uVar7;
+  ushort uVar8;
+  ushort uVar9;
+  ushort uVar10;
+  ushort uVar11;
+  ushort uVar12;
+  ushort uVar13;
+  undefined2 uVar14;
+  uint uVar15;
+  ushort *puVar16;
+  long lVar17;
+  uint uVar18;
+  long lVar19;
+  long lVar20;
+  uint uVar21;
+  long lVar22;
+  uint uVar23;
+  long lVar24;
+  long lVar25;
+  long lVar26;
+  uint uVar27;
+  long lVar28;
+  uint uVar29;
+  uint uVar30;
+  uint uVar31;
+  uint uVar32;
+  
+  param_4 = param_4 >> 1;
+  uVar21 = (uint)param_4;
+  lVar25 = (ulong)~uVar21 << 0x20;
+  if (param_2 == 0) {
+    lVar25 = param_4 * -0x100000000;
+  }
+  uVar1 = *(ushort *)((long)param_1 + ((long)(param_4 * -0x100000000) >> 0x1f));
+  uVar2 = *(ushort *)((long)param_1 + (lVar25 >> 0x1f));
+  lVar25 = param_4 << 0x20;
+  uVar3 = *(ushort *)((long)param_1 + (0x100000000 - lVar25 >> 0x1f));
+  uVar4 = *(ushort *)((long)param_1 + (0x200000000 - lVar25 >> 0x1f));
+  uVar5 = *(ushort *)((long)param_1 + (0x300000000 - lVar25 >> 0x1f));
+  uVar6 = *(ushort *)((long)param_1 + (0x400000000 - lVar25 >> 0x1f));
+  uVar7 = *(ushort *)((long)param_1 + (0x500000000 - lVar25 >> 0x1f));
+  uVar8 = *(ushort *)((long)param_1 + (0x600000000 - lVar25 >> 0x1f));
+  uVar9 = *(ushort *)((long)param_1 + (0x700000000 - lVar25 >> 0x1f));
+  uVar10 = uVar9;
+  if (param_3 != 0) {
+    uVar10 = *(ushort *)((long)param_1 + (0x800000000 - lVar25 >> 0x1f));
+  }
+  lVar22 = (long)((ulong)~uVar21 << 0x20) >> 0x1f;
+  uVar11 = param_1[-1];
+  puVar16 = (ushort *)((long)param_1 + lVar22);
+  if (param_2 == 0) {
+    puVar16 = param_1 + -1;
+  }
+  uVar12 = *(ushort *)((long)param_1 + (lVar25 + -0x100000000 >> 0x1f));
+  lVar26 = (long)(param_4 * 0x500000000) >> 0x1f;
+  uVar30 = (uint)*(ushort *)((long)param_1 + lVar26 + -2);
+  lVar17 = (long)(int)(uVar21 * 2);
+  uVar15 = (uint)(ushort)param_1[lVar17 + -1];
+  uVar23 = uVar12 + 2 + (uint)*puVar16 + (uint)uVar11 * 2 >> 2;
+  lVar20 = (long)(param_4 * 0x300000000) >> 0x1f;
+  uVar18 = (uint)*(ushort *)((long)param_1 + lVar20 + -2);
+  lVar24 = (long)(int)(uVar21 * 4);
+  uVar21 = (uint)(ushort)param_1[lVar24 + -1];
+  uVar32 = uVar12 + 2 + uVar15 * 2 + uVar18 >> 2;
+  uVar27 = uVar21 + 2 + uVar15 + uVar18 * 2 >> 2;
+  uVar29 = uVar30 + 2 + uVar18 + uVar21 * 2 >> 2;
+  lVar19 = (long)(param_4 * 0x600000000) >> 0x1f;
+  uVar31 = (uint)*(ushort *)((long)param_1 + lVar19 + -2);
+  uVar18 = uVar31 + 2 + uVar21 + uVar30 * 2 >> 2;
+  lVar28 = (long)(param_4 * 0x700000000) >> 0x1f;
+  uVar13 = *(ushort *)((long)param_1 + lVar28 + -2);
+  uVar21 = uVar13 + 2 + uVar30 + uVar31 * 2 >> 2;
+  uVar30 = uVar1 + 2 + (uint)uVar11 + (uint)*(ushort *)((long)param_1 + lVar22) * 2 >> 2;
+  *(short *)((long)param_1 + lVar28) =
+       (short)(uVar18 + 2 + (uVar31 + 2 + (uint)uVar13 + (uint)uVar13 * 2 >> 2) + uVar21 * 2 >> 2);
+  uVar14 = (undefined2)(uVar21 + 2 + uVar29 + uVar18 * 2 >> 2);
+  *(undefined2 *)((long)param_1 + lVar28 + 2) = uVar14;
+  *(undefined2 *)((long)param_1 + lVar19) = uVar14;
+  uVar21 = uVar15 + 2 + (uint)uVar11 + (uint)uVar12 * 2 >> 2;
+  uVar14 = (undefined2)(uVar18 + 2 + uVar27 + uVar29 * 2 >> 2);
+  *(undefined2 *)((long)param_1 + lVar28 + 4) = uVar14;
+  *(undefined2 *)((long)param_1 + lVar19 + 2) = uVar14;
+  *(undefined2 *)((long)param_1 + lVar26) = uVar14;
+  uVar14 = (undefined2)(uVar32 + 2 + uVar27 * 2 + uVar29 >> 2);
+  *(undefined2 *)((long)param_1 + lVar28 + 6) = uVar14;
+  *(undefined2 *)((long)param_1 + lVar19 + 4) = uVar14;
+  *(undefined2 *)((long)param_1 + lVar26 + 2) = uVar14;
+  param_1[lVar24] = uVar14;
+  uVar14 = (undefined2)(uVar21 + 2 + uVar32 * 2 + uVar27 >> 2);
+  *(undefined2 *)((long)param_1 + lVar28 + 8) = uVar14;
+  *(undefined2 *)((long)param_1 + lVar19 + 6) = uVar14;
+  *(undefined2 *)((long)param_1 + lVar26 + 4) = uVar14;
+  param_1[lVar24 + 1] = uVar14;
+  *(undefined2 *)((long)param_1 + lVar20) = uVar14;
+  uVar14 = (undefined2)(uVar32 + 2 + uVar23 + uVar21 * 2 >> 2);
+  *(undefined2 *)((long)param_1 + lVar28 + 10) = uVar14;
+  *(undefined2 *)((long)param_1 + lVar19 + 8) = uVar14;
+  *(undefined2 *)((long)param_1 + lVar26 + 6) = uVar14;
+  param_1[lVar24 + 2] = uVar14;
+  *(undefined2 *)((long)param_1 + lVar20 + 2) = uVar14;
+  param_1[lVar17] = uVar14;
+  uVar14 = (undefined2)(uVar21 + 2 + uVar23 * 2 + uVar30 >> 2);
+  *(undefined2 *)((long)param_1 + lVar28 + 0xc) = uVar14;
+  *(undefined2 *)((long)param_1 + lVar19 + 10) = uVar14;
+  *(undefined2 *)((long)param_1 + lVar26 + 8) = uVar14;
+  param_1[lVar24 + 3] = uVar14;
+  *(undefined2 *)((long)param_1 + lVar20 + 4) = uVar14;
+  param_1[lVar17 + 1] = uVar14;
+  *(undefined2 *)((long)param_1 + (lVar25 >> 0x1f)) = uVar14;
+  uVar29 = uVar6 + 2 + (uint)uVar7 * 2 + (uint)uVar8 >> 2;
+  uVar18 = uVar6 + 2 + (uint)uVar4 + (uint)uVar5 * 2 >> 2;
+  uVar21 = uVar3 + 2 + (uint)uVar4 * 2 + (uint)uVar5 >> 2;
+  uVar15 = uVar1 + 2 + (uint)uVar3 * 2 + (uint)uVar4 >> 2;
+  uVar27 = uVar3 + 2 + (uint)uVar2 + (uint)uVar1 * 2 >> 2;
+  uVar14 = (undefined2)(uVar27 + 2 + uVar23 + uVar30 * 2 >> 2);
+  *(undefined2 *)((long)param_1 + lVar28 + 0xe) = uVar14;
+  *(undefined2 *)((long)param_1 + lVar19 + 0xc) = uVar14;
+  *(undefined2 *)((long)param_1 + lVar26 + 10) = uVar14;
+  param_1[lVar24 + 4] = uVar14;
+  *(undefined2 *)((long)param_1 + lVar20 + 6) = uVar14;
+  param_1[lVar17 + 2] = uVar14;
+  *(undefined2 *)((long)param_1 + (lVar25 + 0x100000000 >> 0x1f)) = uVar14;
+  *param_1 = uVar14;
+  uVar14 = (undefined2)(uVar15 + 2 + uVar27 * 2 + uVar30 >> 2);
+  *(undefined2 *)((long)param_1 + lVar19 + 0xe) = uVar14;
+  *(undefined2 *)((long)param_1 + lVar26 + 0xc) = uVar14;
+  param_1[lVar24 + 5] = uVar14;
+  *(undefined2 *)((long)param_1 + lVar20 + 8) = uVar14;
+  param_1[lVar17 + 3] = uVar14;
+  *(undefined2 *)((long)param_1 + (lVar25 + 0x200000000 >> 0x1f)) = uVar14;
+  param_1[1] = uVar14;
+  uVar14 = (undefined2)(uVar27 + 2 + uVar15 * 2 + uVar21 >> 2);
+  *(undefined2 *)((long)param_1 + lVar26 + 0xe) = uVar14;
+  param_1[lVar24 + 6] = uVar14;
+  *(undefined2 *)((long)param_1 + lVar20 + 10) = uVar14;
+  param_1[lVar17 + 4] = uVar14;
+  *(undefined2 *)((long)param_1 + (lVar25 + 0x300000000 >> 0x1f)) = uVar14;
+  param_1[2] = uVar14;
+  uVar14 = (undefined2)(uVar15 + 2 + uVar21 * 2 + uVar18 >> 2);
+  param_1[lVar24 + 7] = uVar14;
+  *(undefined2 *)((long)param_1 + lVar20 + 0xc) = uVar14;
+  param_1[lVar17 + 5] = uVar14;
+  *(undefined2 *)((long)param_1 + (lVar25 + 0x400000000 >> 0x1f)) = uVar14;
+  param_1[3] = uVar14;
+  uVar15 = uVar7 + 2 + (uint)uVar5 + (uint)uVar6 * 2 >> 2;
+  uVar14 = (undefined2)(uVar15 + 2 + uVar21 + uVar18 * 2 >> 2);
+  *(undefined2 *)((long)param_1 + lVar20 + 0xe) = uVar14;
+  param_1[lVar17 + 6] = uVar14;
+  *(undefined2 *)((long)param_1 + (lVar25 + 0x500000000 >> 0x1f)) = uVar14;
+  param_1[4] = uVar14;
+  uVar14 = (undefined2)(uVar29 + 2 + uVar18 + uVar15 * 2 >> 2);
+  param_1[lVar17 + 7] = uVar14;
+  *(undefined2 *)((long)param_1 + (lVar25 + 0x600000000 >> 0x1f)) = uVar14;
+  param_1[5] = uVar14;
+  uVar21 = uVar7 + 2 + (uint)uVar8 * 2 + (uint)uVar9 >> 2;
+  uVar14 = (undefined2)(uVar21 + 2 + uVar15 + uVar29 * 2 >> 2);
+  *(undefined2 *)((long)param_1 + (lVar25 + 0x700000000 >> 0x1f)) = uVar14;
+  param_1[6] = uVar14;
+  param_1[7] = (short)((uVar10 + 2 + (uint)uVar8 + (uint)uVar9 * 2 >> 2) + 2 + uVar29 + uVar21 * 2
+                      >> 2);
+  return;
+}
+

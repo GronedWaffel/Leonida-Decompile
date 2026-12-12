@@ -1,0 +1,276 @@
+/* Static decompilation of LeonidaLoader_v0.6.elf. Types and names may be inferred. */
+
+void ff_tx_mdct_pfa_9xM_inv_int32_c(int *param_1,long param_2,long param_3,ulong param_4)
+
+{
+  int iVar1;
+  long lVar2;
+  int *piVar3;
+  int iVar4;
+  int iVar5;
+  long lVar6;
+  long lVar7;
+  int iVar8;
+  int iVar9;
+  int iVar10;
+  long lVar11;
+  long lVar12;
+  int iVar13;
+  long lVar14;
+  long lVar15;
+  long lVar16;
+  int iVar17;
+  int iVar18;
+  long lVar19;
+  uint uVar20;
+  int iVar21;
+  int iVar22;
+  int iVar23;
+  long lVar24;
+  long lVar25;
+  int *piVar26;
+  int iVar27;
+  ulong uVar28;
+  int *piVar29;
+  int iVar30;
+  int *piVar31;
+  int iVar32;
+  int iVar33;
+  int iVar34;
+  int iVar35;
+  int iVar36;
+  long lVar37;
+  long lVar38;
+  long lVar39;
+  long lVar40;
+  int iVar41;
+  int iVar42;
+  long lVar43;
+  int iVar44;
+  int iVar45;
+  long lVar46;
+  long lVar47;
+  int *piVar48;
+  int iVar49;
+  int iVar50;
+  long lVar51;
+  long lVar52;
+  int iVar53;
+  long lVar54;
+  long lVar55;
+  int iVar56;
+  long lVar57;
+  int *piStack_90;
+  
+  piVar48 = *(int **)(param_1 + 4);
+  piVar29 = *(int **)(param_1 + 8);
+  lVar16 = *(long *)(param_1 + 2);
+  iVar1 = *piVar29;
+  lVar54 = (long)iVar1;
+  iVar4 = *param_1 >> 1;
+  uVar20 = *param_1 >> 2;
+  if (0 < iVar4) {
+    param_4 = param_4 >> 2;
+    lVar15 = param_3 + (lVar54 * 0x12 + -1) * param_4 * 4;
+    lVar2 = *(long *)(param_1 + 6);
+    lVar7 = 0;
+    piStack_90 = *(int **)(piVar29 + 2);
+    do {
+      lVar6 = (long)*(int *)(lVar16 + lVar7 * 4);
+      lVar24 = (long)*(int *)(param_3 + lVar6 * param_4 * 4);
+      iVar34 = *piVar48;
+      lVar11 = (long)*(int *)(lVar15 + -lVar6 * param_4 * 4);
+      iVar30 = piVar48[1];
+      lVar12 = (long)*(int *)(lVar16 + 4 + lVar7 * 4);
+      lVar6 = (long)*(int *)(lVar16 + 8 + lVar7 * 4);
+      lVar37 = (long)*(int *)(param_3 + lVar12 * param_4 * 4);
+      lVar25 = (long)*(int *)(lVar15 + -lVar12 * param_4 * 4);
+      lVar43 = (long)*(int *)(param_3 + lVar6 * param_4 * 4);
+      lVar38 = (long)*(int *)(lVar15 + -lVar6 * param_4 * 4);
+      lVar6 = (long)*(int *)(lVar16 + 0xc + lVar7 * 4);
+      lVar46 = (long)*(int *)(param_3 + lVar6 * param_4 * 4);
+      lVar55 = (long)*(int *)(lVar15 + -lVar6 * param_4 * 4);
+      lVar6 = (long)*(int *)(lVar16 + 0x10 + lVar7 * 4);
+      lVar51 = (long)*(int *)(lVar15 + -lVar6 * param_4 * 4);
+      lVar6 = (long)*(int *)(param_3 + lVar6 * param_4 * 4);
+      lVar57 = (long)*(int *)(lVar16 + 0x14 + lVar7 * 4);
+      lVar12 = (long)*(int *)(lVar16 + 0x18 + lVar7 * 4);
+      lVar39 = (long)*(int *)(lVar15 + -lVar57 * param_4 * 4);
+      lVar40 = (long)*(int *)(param_3 + lVar57 * param_4 * 4);
+      lVar14 = (long)*(int *)(param_3 + lVar12 * param_4 * 4);
+      lVar19 = (long)*(int *)(lVar15 + -lVar12 * param_4 * 4);
+      lVar57 = (long)*(int *)(lVar16 + 0x1c + lVar7 * 4);
+      lVar12 = (long)*(int *)(param_3 + lVar57 * param_4 * 4);
+      lVar52 = (long)*(int *)(lVar15 + -lVar57 * param_4 * 4);
+      lVar57 = (long)*(int *)(lVar16 + 0x20 + lVar7 * 4);
+      lVar47 = (long)*(int *)(lVar15 + -lVar57 * param_4 * 4);
+      lVar57 = (long)*(int *)(param_3 + lVar57 * param_4 * 4);
+      iVar22 = (int)((piVar48[2] * lVar25 - piVar48[3] * lVar37) + 0x40000000U >> 0x1f);
+      iVar35 = (int)((piVar48[0x10] * lVar47 - piVar48[0x11] * lVar57) + 0x40000000U >> 0x1f);
+      iVar8 = iVar22 - iVar35;
+      iVar35 = iVar35 + iVar22;
+      iVar22 = (int)((ulong)(piVar48[2] * lVar37 + 0x40000000 + piVar48[3] * lVar25) >> 0x1f);
+      iVar56 = (int)((ulong)(piVar48[0x10] * lVar57 + 0x40000000 + piVar48[0x11] * lVar47) >> 0x1f);
+      iVar9 = iVar22 - iVar56;
+      iVar56 = iVar56 + iVar22;
+      iVar22 = (int)((piVar48[4] * lVar38 - piVar48[5] * lVar43) + 0x40000000U >> 0x1f);
+      iVar17 = (int)((piVar48[0xe] * lVar52 - piVar48[0xf] * lVar12) + 0x40000000U >> 0x1f);
+      iVar27 = iVar22 - iVar17;
+      iVar17 = iVar17 + iVar22;
+      iVar22 = (int)((ulong)(piVar48[4] * lVar43 + 0x40000000 + piVar48[5] * lVar38) >> 0x1f);
+      iVar44 = (int)((ulong)(piVar48[0xe] * lVar12 + 0x40000000 + piVar48[0xf] * lVar52) >> 0x1f);
+      iVar10 = iVar22 - iVar44;
+      iVar44 = iVar44 + iVar22;
+      iVar32 = (int)((piVar48[6] * lVar55 - piVar48[7] * lVar46) + 0x40000000U >> 0x1f);
+      iVar41 = (int)((piVar48[0xc] * lVar19 - piVar48[0xd] * lVar14) + 0x40000000U >> 0x1f);
+      iVar42 = iVar41 + iVar32;
+      iVar22 = (int)((piVar48[8] * lVar51 - piVar48[9] * lVar6) + 0x40000000U >> 0x1f);
+      iVar36 = (int)((ulong)(piVar48[6] * lVar46 + 0x40000000 + piVar48[7] * lVar55) >> 0x1f);
+      iVar21 = (int)((piVar48[10] * lVar39 - piVar48[0xb] * lVar40) + 0x40000000U >> 0x1f);
+      iVar33 = iVar22 - iVar21;
+      iVar21 = iVar21 + iVar22;
+      iVar50 = (int)((ulong)(piVar48[0xc] * lVar14 + 0x40000000 + piVar48[0xd] * lVar19) >> 0x1f);
+      iVar13 = iVar50 + iVar36;
+      iVar22 = (int)((ulong)(piVar48[8] * lVar6 + 0x40000000 + piVar48[9] * lVar51) >> 0x1f);
+      iVar23 = (int)((ulong)(piVar48[10] * lVar40 + 0x40000000 + piVar48[0xb] * lVar39) >> 0x1f);
+      iVar49 = iVar22 - iVar23;
+      iVar23 = iVar23 + iVar22;
+      iVar18 = iVar17 + iVar35 + iVar21;
+      iVar45 = iVar44 + iVar56 + iVar23;
+      lVar25 = (long)*piStack_90;
+      iVar22 = (int)((iVar34 * lVar11 - iVar30 * lVar24) + 0x40000000U >> 0x1f);
+      iVar53 = iVar42 + iVar22;
+      *(int *)(lVar2 + lVar25 * 8) = iVar18 + iVar53;
+      iVar34 = (int)((ulong)(iVar34 * lVar24 + 0x40000000 + iVar30 * lVar11) >> 0x1f);
+      iVar5 = iVar13 + iVar34;
+      *(int *)(lVar2 + 4 + lVar25 * 8) = iVar45 + iVar5;
+      lVar38 = (long)(iVar35 - iVar21);
+      lVar24 = (long)(iVar8 - iVar33);
+      lVar6 = (long)(int)ff_tx_tab_9_int32._0_4_;
+      iVar22 = (int)(iVar42 * lVar6 + 0x40000000U >> 0x1f) + iVar22;
+      iVar5 = (int)(iVar45 * lVar6 + 0x40000000U >> 0x1f) + iVar5;
+      iVar53 = (int)(iVar18 * lVar6 + 0x40000000U >> 0x1f) + iVar53;
+      iVar34 = (int)(iVar13 * lVar6 + 0x40000000U >> 0x1f) + iVar34;
+      lVar19 = (long)(int)ff_tx_tab_9_int32._20_4_;
+      lVar12 = (long)(iVar17 - iVar21);
+      lVar14 = (long)(iVar56 - iVar23);
+      lVar40 = (long)(iVar10 + iVar49);
+      lVar6 = (long)(iVar44 - iVar23);
+      lVar39 = (long)(int)ff_tx_tab_9_int32._16_4_;
+      lVar11 = (long)(int)ff_tx_tab_9_int32._4_4_;
+      lVar37 = (long)(iVar9 - iVar49);
+      lVar57 = (long)(iVar27 + iVar33);
+      iVar42 = (int)((lVar37 * lVar39 - (int)ff_tx_tab_9_int32._28_4_ * lVar40) + 0x40000000U >>
+                    0x1f);
+      iVar44 = (int)((ulong)((int)ff_tx_tab_9_int32._12_4_ * lVar37 + 0x40000000 + lVar39 * lVar40)
+                    >> 0x1f);
+      iVar30 = (int)((ulong)((int)ff_tx_tab_9_int32._8_4_ * lVar38 + 0x40000000 + lVar19 * lVar12)
+                    >> 0x1f);
+      iVar13 = iVar22 + iVar30;
+      iVar18 = (int)((lVar38 * lVar19 - lVar12 * (int)ff_tx_tab_9_int32._24_4_) + 0x40000000U >>
+                    0x1f);
+      iVar17 = iVar22 + iVar18;
+      iVar22 = iVar22 - (iVar30 + iVar18);
+      iVar30 = (int)((ulong)((int)ff_tx_tab_9_int32._8_4_ * lVar14 + 0x40000000 + lVar19 * lVar6) >>
+                    0x1f);
+      iVar23 = iVar34 + iVar30;
+      iVar21 = (int)((lVar14 * lVar19 - (int)ff_tx_tab_9_int32._24_4_ * lVar6) + 0x40000000U >> 0x1f
+                    );
+      iVar35 = iVar34 + iVar21;
+      iVar18 = (int)((iVar36 - iVar50) * lVar11 + 0x40000000U >> 0x1f);
+      iVar45 = iVar44 + iVar18;
+      iVar36 = iVar42 - iVar18;
+      iVar18 = (iVar42 - iVar44) + iVar18;
+      iVar34 = iVar34 - (iVar30 + iVar21);
+      iVar30 = (int)((lVar24 * lVar39 - lVar57 * (int)ff_tx_tab_9_int32._28_4_) + 0x40000000U >>
+                    0x1f);
+      iVar50 = (int)((iVar32 - iVar41) * lVar11 + 0x40000000U >> 0x1f);
+      iVar21 = iVar30 - iVar50;
+      iVar32 = (int)((ulong)((int)ff_tx_tab_9_int32._12_4_ * lVar24 + 0x40000000 + lVar39 * lVar57)
+                    >> 0x1f);
+      iVar42 = iVar32 + iVar50;
+      iVar50 = (iVar30 - iVar32) + iVar50;
+      lVar6 = lVar2 + lVar25 * 8;
+      *(int *)(lVar6 + lVar54 * 8) = iVar13 + iVar45;
+      *(int *)(lVar6 + 4 + lVar54 * 8) = iVar23 - iVar42;
+      *(int *)(lVar54 * 0x10 + lVar6) = iVar17 + iVar36;
+      *(int *)(lVar54 * 0x10 + 4 + lVar6) = iVar35 - iVar21;
+      iVar30 = (int)(((iVar9 - iVar10) + iVar49) * lVar11 + 0x40000000U >> 0x1f);
+      *(int *)(lVar54 * 0x18 + lVar6) = iVar53 + iVar30;
+      iVar8 = (int)(((iVar8 - iVar27) + iVar33) * lVar11 + 0x40000000U >> 0x1f);
+      *(int *)(lVar54 * 0x18 + 4 + lVar6) = iVar5 - iVar8;
+      *(int *)(lVar54 * 0x20 + lVar6) = iVar18 + iVar22;
+      *(int *)(lVar54 * 0x20 + 4 + lVar6) = iVar34 - iVar50;
+      *(int *)(lVar54 * 0x28 + lVar6) = iVar22 - iVar18;
+      *(int *)(lVar54 * 0x28 + 4 + lVar6) = iVar50 + iVar34;
+      *(int *)(lVar54 * 0x30 + lVar6) = iVar53 - iVar30;
+      *(int *)(lVar54 * 0x30 + 4 + lVar6) = iVar5 + iVar8;
+      *(int *)(lVar54 * 0x38 + lVar6) = iVar17 - iVar36;
+      *(int *)(lVar54 * 0x38 + 4 + lVar6) = iVar21 + iVar35;
+      *(int *)(lVar54 * 0x40 + lVar6) = iVar13 - iVar45;
+      *(int *)(lVar54 * 0x40 + 4 + lVar6) = iVar42 + iVar23;
+      piVar48 = piVar48 + 0x12;
+      lVar7 = lVar7 + 9;
+      piStack_90 = piStack_90 + 1;
+    } while ((int)lVar7 < iVar4);
+    piVar29 = *(int **)(param_1 + 8);
+  }
+  (**(code **)(param_1 + 10))(piVar29,*(undefined8 *)(param_1 + 6),*(undefined8 *)(param_1 + 6),8);
+  lVar15 = lVar54 * 8 + *(long *)(param_1 + 6);
+  (**(code **)(param_1 + 10))(*(undefined8 *)(param_1 + 8),lVar15,lVar15,8);
+  lVar15 = lVar54 * 0x10 + *(long *)(param_1 + 6);
+  (**(code **)(param_1 + 10))(*(undefined8 *)(param_1 + 8),lVar15,lVar15,8);
+  lVar15 = lVar54 * 0x18 + *(long *)(param_1 + 6);
+  (**(code **)(param_1 + 10))(*(undefined8 *)(param_1 + 8),lVar15,lVar15,8);
+  lVar15 = lVar54 * 0x20 + *(long *)(param_1 + 6);
+  (**(code **)(param_1 + 10))(*(undefined8 *)(param_1 + 8),lVar15,lVar15,8);
+  lVar15 = lVar54 * 0x28 + *(long *)(param_1 + 6);
+  (**(code **)(param_1 + 10))(*(undefined8 *)(param_1 + 8),lVar15,lVar15,8);
+  lVar15 = lVar54 * 0x30 + *(long *)(param_1 + 6);
+  (**(code **)(param_1 + 10))(*(undefined8 *)(param_1 + 8),lVar15,lVar15,8);
+  lVar15 = lVar54 * 0x38 + *(long *)(param_1 + 6);
+  (**(code **)(param_1 + 10))(*(undefined8 *)(param_1 + 8),lVar15,lVar15,8);
+  lVar54 = lVar54 * 0x40 + *(long *)(param_1 + 6);
+  (**(code **)(param_1 + 10))(*(undefined8 *)(param_1 + 8),lVar54,lVar54,8);
+  if (0 < (int)uVar20) {
+    lVar2 = *(long *)(param_1 + 6);
+    uVar28 = (ulong)uVar20;
+    lVar7 = 0;
+    lVar15 = uVar28 * 8;
+    lVar54 = uVar28 * 4 + (long)(iVar1 * 9) * 4;
+    piVar26 = (int *)(lVar16 + lVar54);
+    piVar29 = (int *)(lVar16 + -4 + lVar54);
+    lVar16 = param_2 + 4;
+    param_2 = param_2 + -4;
+    piVar3 = piVar48;
+    do {
+      piVar31 = piVar3 + -2;
+      iVar1 = *piVar29;
+      iVar4 = piVar3[uVar28 * 2 + -1];
+      iVar34 = *piVar26;
+      piVar26 = piVar26 + 1;
+      piVar29 = piVar29 + -1;
+      lVar7 = lVar7 + 8;
+      lVar54 = (long)*(int *)(lVar2 + 4 + (long)iVar1 * 8);
+      lVar12 = (long)*(int *)(lVar2 + (long)iVar1 * 8);
+      lVar11 = (long)*(int *)(lVar2 + 4 + (long)iVar34 * 8);
+      lVar6 = (long)*(int *)(lVar2 + (long)iVar34 * 8);
+      *(int *)(param_2 + -4 + lVar15) =
+           (int)((iVar4 * lVar54 - piVar31[uVar28 * 2] * lVar12) + 0x40000000U >> 0x1f);
+      *(int *)(lVar16 + lVar15) =
+           (int)((ulong)(iVar4 * lVar12 + 0x40000000 + piVar31[uVar28 * 2] * lVar54) >> 0x1f);
+      iVar1 = piVar48[uVar28 * 2 + 1];
+      *(int *)(lVar16 + -4 + lVar15) =
+           (int)((iVar1 * lVar11 - piVar48[uVar28 * 2] * lVar6) + 0x40000000U >> 0x1f);
+      lVar16 = lVar16 + 8;
+      piVar3 = piVar48 + uVar28 * 2;
+      piVar48 = piVar48 + 2;
+      *(int *)(param_2 + lVar15) =
+           (int)((ulong)(iVar1 * lVar6 + 0x40000000 + *piVar3 * lVar11) >> 0x1f);
+      param_2 = param_2 + -8;
+      piVar3 = piVar31;
+    } while (lVar15 - lVar7 != 0);
+  }
+  return;
+}
+

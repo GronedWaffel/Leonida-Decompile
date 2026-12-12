@@ -1,0 +1,110 @@
+/* Static decompilation of LeonidaLoader_v0.6.elf. Types and names may be inferred. */
+
+void pred16x16_horizontal_9_c(long *param_1,ulong param_2)
+
+{
+  long *plVar1;
+  long lVar2;
+  long lVar3;
+  
+  lVar3 = (long)param_2 >> 1;
+  lVar2 = (ulong)*(ushort *)((long)param_1 + -2) * 0x1000100010001;
+  *param_1 = lVar2;
+  param_1[1] = lVar2;
+  param_1[2] = lVar2;
+  param_1[3] = lVar2;
+  lVar2 = (ulong)*(ushort *)((long)param_1 + ((param_2 & 0xfffffffffffffffe) - 2)) * 0x1000100010001
+  ;
+  plVar1 = (long *)((long)param_1 + (param_2 & 0xfffffffffffffffe));
+  *plVar1 = lVar2;
+  plVar1[1] = lVar2;
+  plVar1[2] = lVar2;
+  plVar1[3] = lVar2;
+  lVar2 = (ulong)*(ushort *)((long)param_1 + (param_2 & 0x7ffffffffffffffe) * 2 + -2) *
+          0x1000100010001;
+  plVar1 = (long *)((long)param_1 + (param_2 & 0x7ffffffffffffffe) * 2);
+  *plVar1 = lVar2;
+  plVar1[1] = lVar2;
+  plVar1[2] = lVar2;
+  plVar1[3] = lVar2;
+  lVar2 = (ulong)*(ushort *)((long)param_1 + lVar3 * 6 + -2) * 0x1000100010001;
+  plVar1 = (long *)((long)param_1 + lVar3 * 6);
+  *plVar1 = lVar2;
+  plVar1[1] = lVar2;
+  plVar1[2] = lVar2;
+  plVar1[3] = lVar2;
+  lVar2 = (ulong)*(ushort *)((long)param_1 + lVar3 * 8 + -2) * 0x1000100010001;
+  plVar1 = param_1 + lVar3;
+  *plVar1 = lVar2;
+  plVar1[1] = lVar2;
+  plVar1[2] = lVar2;
+  plVar1[3] = lVar2;
+  lVar2 = (ulong)*(ushort *)((long)param_1 + lVar3 * 10 + -2) * 0x1000100010001;
+  plVar1 = (long *)((long)param_1 + lVar3 * 10);
+  *plVar1 = lVar2;
+  plVar1[1] = lVar2;
+  plVar1[2] = lVar2;
+  plVar1[3] = lVar2;
+  lVar2 = (ulong)*(ushort *)((long)param_1 + lVar3 * 0xc + -2) * 0x1000100010001;
+  plVar1 = (long *)((long)param_1 + lVar3 * 0xc);
+  *plVar1 = lVar2;
+  plVar1[1] = lVar2;
+  plVar1[2] = lVar2;
+  plVar1[3] = lVar2;
+  lVar2 = (ulong)*(ushort *)((long)param_1 + lVar3 * 0xe + -2) * 0x1000100010001;
+  plVar1 = (long *)((long)param_1 + lVar3 * 0xe);
+  *plVar1 = lVar2;
+  plVar1[1] = lVar2;
+  plVar1[2] = lVar2;
+  plVar1[3] = lVar2;
+  lVar2 = (ulong)*(ushort *)((long)param_1 + lVar3 * 0x10 + -2) * 0x1000100010001;
+  plVar1 = param_1 + lVar3 * 2;
+  *plVar1 = lVar2;
+  plVar1[1] = lVar2;
+  plVar1[2] = lVar2;
+  plVar1[3] = lVar2;
+  lVar2 = (ulong)*(ushort *)((long)param_1 + lVar3 * 0x12 + -2) * 0x1000100010001;
+  plVar1 = (long *)((long)param_1 + lVar3 * 0x12);
+  *plVar1 = lVar2;
+  plVar1[1] = lVar2;
+  plVar1[2] = lVar2;
+  plVar1[3] = lVar2;
+  lVar2 = (ulong)*(ushort *)((long)param_1 + lVar3 * 0x14 + -2) * 0x1000100010001;
+  plVar1 = (long *)((long)param_1 + lVar3 * 0x14);
+  *plVar1 = lVar2;
+  plVar1[1] = lVar2;
+  plVar1[2] = lVar2;
+  plVar1[3] = lVar2;
+  lVar2 = (ulong)*(ushort *)((long)param_1 + lVar3 * 0x16 + -2) * 0x1000100010001;
+  plVar1 = (long *)((long)param_1 + lVar3 * 0x16);
+  *plVar1 = lVar2;
+  plVar1[1] = lVar2;
+  plVar1[2] = lVar2;
+  plVar1[3] = lVar2;
+  lVar2 = (ulong)*(ushort *)((long)param_1 + lVar3 * 0x18 + -2) * 0x1000100010001;
+  plVar1 = param_1 + lVar3 * 3;
+  *plVar1 = lVar2;
+  plVar1[1] = lVar2;
+  plVar1[2] = lVar2;
+  plVar1[3] = lVar2;
+  lVar2 = (ulong)*(ushort *)((long)param_1 + lVar3 * 0x1a + -2) * 0x1000100010001;
+  plVar1 = (long *)((long)param_1 + lVar3 * 0x1a);
+  *plVar1 = lVar2;
+  plVar1[1] = lVar2;
+  plVar1[2] = lVar2;
+  plVar1[3] = lVar2;
+  lVar2 = (ulong)*(ushort *)((long)param_1 + lVar3 * 0x1c + -2) * 0x1000100010001;
+  plVar1 = (long *)((long)param_1 + lVar3 * 0x1c);
+  *plVar1 = lVar2;
+  plVar1[1] = lVar2;
+  plVar1[2] = lVar2;
+  plVar1[3] = lVar2;
+  lVar2 = (ulong)*(ushort *)((long)param_1 + lVar3 * 0x1e + -2) * 0x1000100010001;
+  param_1 = (long *)((long)param_1 + lVar3 * 0x1e);
+  *param_1 = lVar2;
+  param_1[1] = lVar2;
+  param_1[2] = lVar2;
+  param_1[3] = lVar2;
+  return;
+}
+

@@ -1,0 +1,98 @@
+/* Static decompilation of LeonidaLoader_v0.6.elf. Types and names may be inferred. */
+
+void pred16x16_vertical_12_c(undefined8 *param_1,ulong param_2)
+
+{
+  undefined8 uVar1;
+  undefined8 uVar2;
+  undefined8 uVar3;
+  undefined8 uVar4;
+  long lVar5;
+  long lVar6;
+  undefined8 *puVar7;
+  long lVar8;
+  long lVar9;
+  long lVar10;
+  
+  lVar6 = (long)(int)(param_2 >> 1);
+  lVar8 = (param_2 >> 1) << 0x20;
+  puVar7 = (undefined8 *)((long)param_1 + lVar6 * -2);
+  lVar9 = lVar8 >> 0x1c;
+  uVar1 = *puVar7;
+  uVar2 = puVar7[1];
+  uVar3 = puVar7[2];
+  lVar10 = lVar8 >> 0x1e;
+  lVar8 = lVar8 >> 0x1d;
+  lVar5 = lVar6 * 0xe;
+  uVar4 = *(undefined8 *)((long)param_1 + lVar6 * -2 + 0x18);
+  *param_1 = uVar1;
+  param_1[1] = uVar2;
+  param_1[2] = uVar3;
+  param_1[3] = uVar4;
+  *(undefined8 *)((long)param_1 + lVar6 * 2) = uVar1;
+  *(undefined8 *)((long)param_1 + lVar6 * 2 + 8) = uVar2;
+  *(undefined8 *)((long)param_1 + lVar6 * 2 + 0x10) = uVar3;
+  *(undefined8 *)((long)param_1 + lVar6 * 2 + 0x18) = uVar4;
+  *(undefined8 *)((long)param_1 + lVar10) = uVar1;
+  *(undefined8 *)((long)param_1 + lVar10 + 8) = uVar2;
+  *(undefined8 *)((long)param_1 + lVar10 + 0x10) = uVar3;
+  *(undefined8 *)((long)param_1 + lVar10 + 0x18) = uVar4;
+  *(undefined8 *)((long)param_1 + lVar6 * 6) = uVar1;
+  *(undefined8 *)((long)param_1 + lVar6 * 6 + 8) = uVar2;
+  *(undefined8 *)((long)param_1 + lVar6 * 6 + 0x10) = uVar3;
+  *(undefined8 *)((long)param_1 + lVar6 * 6 + 0x18) = uVar4;
+  *(undefined8 *)((long)param_1 + lVar8) = uVar1;
+  *(undefined8 *)((long)param_1 + lVar8 + 8) = uVar2;
+  *(undefined8 *)((long)param_1 + lVar8 + 0x10) = uVar3;
+  *(undefined8 *)((long)param_1 + lVar8 + 0x18) = uVar4;
+  *(undefined8 *)((long)param_1 + lVar6 * 10) = uVar1;
+  *(undefined8 *)((long)param_1 + lVar6 * 10 + 8) = uVar2;
+  *(undefined8 *)((long)param_1 + lVar6 * 10 + 0x10) = uVar3;
+  *(undefined8 *)((long)param_1 + lVar6 * 10 + 0x18) = uVar4;
+  *(undefined8 *)((long)param_1 + lVar6 * 0xc) = uVar1;
+  *(undefined8 *)((long)param_1 + lVar6 * 0xc + 8) = uVar2;
+  *(undefined8 *)((long)param_1 + lVar6 * 0xc + 0x10) = uVar3;
+  *(undefined8 *)((long)param_1 + lVar6 * 0xc + 0x18) = uVar4;
+  *(undefined8 *)((long)param_1 + lVar5) = uVar1;
+  *(undefined8 *)((long)param_1 + lVar5 + 8) = uVar2;
+  *(undefined8 *)((long)param_1 + lVar5 + 0x10) = uVar3;
+  *(undefined8 *)((long)param_1 + lVar5 + 0x18) = uVar4;
+  *(undefined8 *)((long)param_1 + lVar9) = uVar1;
+  *(undefined8 *)((long)param_1 + lVar9 + 8) = uVar2;
+  *(undefined8 *)((long)param_1 + lVar9 + 0x10) = uVar3;
+  *(undefined8 *)((long)param_1 + lVar9 + 0x18) = uVar4;
+  lVar8 = lVar6 * 0x16;
+  *(undefined8 *)((long)param_1 + lVar6 * 0x12) = uVar1;
+  *(undefined8 *)((long)param_1 + lVar6 * 0x12 + 8) = uVar2;
+  *(undefined8 *)((long)param_1 + lVar6 * 0x12 + 0x10) = uVar3;
+  *(undefined8 *)((long)param_1 + lVar6 * 0x12 + 0x18) = uVar4;
+  lVar5 = lVar6 * 0x1c;
+  *(undefined8 *)((long)param_1 + lVar6 * 0x14) = uVar1;
+  *(undefined8 *)((long)param_1 + lVar6 * 0x14 + 8) = uVar2;
+  *(undefined8 *)((long)param_1 + lVar6 * 0x14 + 0x10) = uVar3;
+  *(undefined8 *)((long)param_1 + lVar6 * 0x14 + 0x18) = uVar4;
+  *(undefined8 *)((long)param_1 + lVar8) = uVar1;
+  *(undefined8 *)((long)param_1 + lVar8 + 8) = uVar2;
+  *(undefined8 *)((long)param_1 + lVar8 + 0x10) = uVar3;
+  *(undefined8 *)((long)param_1 + lVar8 + 0x18) = uVar4;
+  param_1[lVar6 * 3] = uVar1;
+  param_1[lVar6 * 3 + 1] = uVar2;
+  param_1[lVar6 * 3 + 2] = uVar3;
+  param_1[lVar6 * 3 + 3] = uVar4;
+  lVar8 = lVar6 * 0x1a;
+  lVar6 = lVar6 * 0x1e;
+  *(undefined8 *)((long)param_1 + lVar8) = uVar1;
+  *(undefined8 *)((long)param_1 + lVar8 + 8) = uVar2;
+  *(undefined8 *)((long)param_1 + lVar8 + 0x10) = uVar3;
+  *(undefined8 *)((long)param_1 + lVar8 + 0x18) = uVar4;
+  *(undefined8 *)((long)param_1 + lVar5) = uVar1;
+  *(undefined8 *)((long)param_1 + lVar5 + 8) = uVar2;
+  *(undefined8 *)((long)param_1 + lVar5 + 0x10) = uVar3;
+  *(undefined8 *)((long)param_1 + lVar5 + 0x18) = uVar4;
+  *(undefined8 *)((long)param_1 + lVar6) = uVar1;
+  *(undefined8 *)((long)param_1 + lVar6 + 8) = uVar2;
+  *(undefined8 *)((long)param_1 + lVar6 + 0x10) = uVar3;
+  *(undefined8 *)((long)param_1 + lVar6 + 0x18) = uVar4;
+  return;
+}
+

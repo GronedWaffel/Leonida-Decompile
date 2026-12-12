@@ -1,0 +1,124 @@
+/* Static decompilation of LeonidaLoader_v0.6.elf. Types and names may be inferred. */
+
+int dct_max16_c(long param_1,long param_2,long param_3,long param_4,int param_5)
+
+{
+  undefined1 auVar1 [16];
+  undefined1 auVar2 [16];
+  undefined1 auVar3 [16];
+  undefined1 auVar4 [16];
+  undefined1 auVar5 [16];
+  undefined1 auVar6 [16];
+  undefined1 auVar7 [16];
+  undefined1 auVar8 [32];
+  int iVar9;
+  undefined1 auStack_c8 [16];
+  undefined1 auStack_b8 [16];
+  undefined1 auStack_a8 [16];
+  undefined1 auStack_98 [16];
+  undefined1 auStack_88 [16];
+  undefined1 auStack_78 [16];
+  undefined1 auStack_68 [16];
+  undefined1 auStack_58 [16];
+  undefined1 auStack_48 [16];
+  
+  (**(code **)(param_1 + 0x1200))(auStack_c8);
+  (**(code **)(param_1 + 0x1188))(auStack_c8);
+  auVar1 = vpabsw_avx(auStack_c8);
+  auVar2 = vpabsw_avx(auStack_88);
+  auVar3 = vpabsw_avx(auStack_78);
+  auVar4 = vpabsw_avx(auStack_58);
+  auVar2 = vpmaxuw_avx(auVar1,auVar2);
+  auVar1 = vpabsw_avx(auStack_b8);
+  auVar3 = vpmaxuw_avx(auVar1,auVar3);
+  auVar1 = vpabsw_avx(auStack_68);
+  auVar3 = vpmaxuw_avx(auVar2,auVar3);
+  auVar2 = vpabsw_avx(auStack_a8);
+  auVar2 = vpmaxuw_avx(auVar2,auVar1);
+  auVar1 = vpabsw_avx(auStack_98);
+  auVar1 = vpmaxuw_avx(auVar1,auVar4);
+  auVar1 = vpmaxuw_avx(auVar2,auVar1);
+  auStack_48 = vpmaxuw_avx(auVar3,auVar1);
+  (**(code **)(param_1 + 0x1200))(auStack_c8,param_2 + 8,param_3 + 8,param_4);
+  (**(code **)(param_1 + 0x1188))(auStack_c8);
+  auVar8 = vpmovzxwd_avx2(auStack_48);
+  auVar1 = vpabsw_avx(auStack_88);
+  auVar2 = vpabsw_avx(auStack_78);
+  auVar3 = vpabsw_avx(auStack_a8);
+  auVar4 = vpabsw_avx(auStack_98);
+  auVar5 = vpmaxud_avx(auVar8._0_16_,auVar8._16_16_);
+  auVar7 = vpshufd_avx(auVar5,0xee);
+  auVar5 = vpmaxud_avx(auVar5,auVar7);
+  auVar7 = vpshufd_avx(auVar5,0x55);
+  auVar6 = vpmaxud_avx(auVar5,auVar7);
+  auVar5 = vpabsw_avx(auStack_b8);
+  auVar7 = vpabsw_avx(auStack_c8);
+  auVar2 = vpmaxuw_avx(auVar5,auVar2);
+  auVar1 = vpmaxuw_avx(auVar7,auVar1);
+  auVar2 = vpmaxuw_avx(auVar1,auVar2);
+  auVar1 = vpabsw_avx(auStack_68);
+  auVar3 = vpmaxuw_avx(auVar3,auVar1);
+  auVar1 = vpabsw_avx(auStack_58);
+  auVar1 = vpmaxuw_avx(auVar4,auVar1);
+  auVar1 = vpmaxuw_avx(auVar3,auVar1);
+  auVar1 = vpmaxuw_avx(auVar2,auVar1);
+  auVar8 = vpmovzxwd_avx2(auVar1);
+  auVar1 = vpmaxud_avx(auVar8._0_16_,auVar8._16_16_);
+  auVar2 = vpshufd_avx(auVar1,0xee);
+  auVar1 = vpmaxud_avx(auVar1,auVar2);
+  auVar2 = vpshufd_avx(auVar1,0x55);
+  auVar1 = vpmaxud_avx(auVar1,auVar2);
+  iVar9 = auVar1._0_4_ + auVar6._0_4_;
+  if (param_5 == 0x10) {
+    (**(code **)(param_1 + 0x1200))(auStack_c8,param_2 + param_4 * 8,param_3 + param_4 * 8,param_4);
+    (**(code **)(param_1 + 0x1188))(auStack_c8);
+    auVar1 = vpabsw_avx(auStack_c8);
+    auVar2 = vpabsw_avx(auStack_88);
+    auVar3 = vpabsw_avx(auStack_78);
+    auVar4 = vpabsw_avx(auStack_58);
+    auVar2 = vpmaxuw_avx(auVar1,auVar2);
+    auVar1 = vpabsw_avx(auStack_b8);
+    auVar3 = vpmaxuw_avx(auVar1,auVar3);
+    auVar1 = vpabsw_avx(auStack_68);
+    auVar3 = vpmaxuw_avx(auVar2,auVar3);
+    auVar2 = vpabsw_avx(auStack_a8);
+    auVar2 = vpmaxuw_avx(auVar2,auVar1);
+    auVar1 = vpabsw_avx(auStack_98);
+    auVar1 = vpmaxuw_avx(auVar1,auVar4);
+    auVar1 = vpmaxuw_avx(auVar2,auVar1);
+    auStack_48 = vpmaxuw_avx(auVar3,auVar1);
+    (**(code **)(param_1 + 0x1200))
+              (auStack_c8,param_2 + 8 + param_4 * 8,param_3 + 8 + param_4 * 8,param_4);
+    (**(code **)(param_1 + 0x1188))(auStack_c8);
+    auVar8 = vpmovzxwd_avx2(auStack_48);
+    auVar1 = vpabsw_avx(auStack_88);
+    auVar2 = vpabsw_avx(auStack_78);
+    auVar3 = vpabsw_avx(auStack_a8);
+    auVar4 = vpabsw_avx(auStack_98);
+    auVar5 = vpmaxud_avx(auVar8._0_16_,auVar8._16_16_);
+    auVar7 = vpshufd_avx(auVar5,0xee);
+    auVar5 = vpmaxud_avx(auVar5,auVar7);
+    auVar7 = vpshufd_avx(auVar5,0x55);
+    auVar6 = vpmaxud_avx(auVar5,auVar7);
+    auVar5 = vpabsw_avx(auStack_b8);
+    auVar7 = vpabsw_avx(auStack_c8);
+    auVar2 = vpmaxuw_avx(auVar5,auVar2);
+    auVar1 = vpmaxuw_avx(auVar7,auVar1);
+    auVar2 = vpmaxuw_avx(auVar1,auVar2);
+    auVar1 = vpabsw_avx(auStack_68);
+    auVar3 = vpmaxuw_avx(auVar3,auVar1);
+    auVar1 = vpabsw_avx(auStack_58);
+    auVar1 = vpmaxuw_avx(auVar4,auVar1);
+    auVar1 = vpmaxuw_avx(auVar3,auVar1);
+    auVar1 = vpmaxuw_avx(auVar2,auVar1);
+    auVar8 = vpmovzxwd_avx2(auVar1);
+    auVar1 = vpmaxud_avx(auVar8._0_16_,auVar8._16_16_);
+    auVar2 = vpshufd_avx(auVar1,0xee);
+    auVar1 = vpmaxud_avx(auVar1,auVar2);
+    auVar2 = vpshufd_avx(auVar1,0x55);
+    auVar1 = vpmaxud_avx(auVar1,auVar2);
+    iVar9 = iVar9 + auVar1._0_4_ + auVar6._0_4_;
+  }
+  return iVar9;
+}
+

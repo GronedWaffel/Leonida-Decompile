@@ -1,0 +1,20 @@
+/* Static decompilation of LeonidaLoader_v0.6.elf. Types and names may be inferred. */
+
+int rd16_c(undefined8 param_1,long param_2,long param_3,long param_4,int param_5)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  
+  iVar1 = rd8x8_c();
+  iVar2 = rd8x8_c(param_1,param_2 + 8,param_3 + 8,param_4);
+  iVar2 = iVar2 + iVar1;
+  if (param_5 == 0x10) {
+    iVar1 = rd8x8_c(param_1,param_2 + param_4 * 8,param_3 + param_4 * 8,param_4);
+    iVar3 = rd8x8_c(param_1,param_2 + 8 + param_4 * 8,param_3 + 8 + param_4 * 8,param_4);
+    iVar2 = iVar2 + iVar3 + iVar1;
+  }
+  return iVar2;
+}
+

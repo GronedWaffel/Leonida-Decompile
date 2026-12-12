@@ -1,0 +1,95 @@
+/* Static decompilation of LeonidaLoader_v0.6.elf. Types and names may be inferred. */
+
+void ff_tx_fft8_ns_int32_c(undefined8 param_1,undefined1 (*param_2) [32],undefined1 (*param_3) [16])
+
+{
+  undefined1 auVar1 [16];
+  undefined1 auVar2 [16];
+  undefined1 auVar3 [16];
+  undefined1 auVar4 [16];
+  undefined1 auVar5 [32];
+  undefined1 auVar6 [16];
+  int iVar7;
+  uint uVar8;
+  int iVar9;
+  int iVar10;
+  long lVar11;
+  int iVar12;
+  uint uVar13;
+  int iVar14;
+  long lVar15;
+  int iVar16;
+  int iVar17;
+  long lVar18;
+  int iVar19;
+  long lVar20;
+  undefined1 auVar21 [32];
+  undefined1 auVar22 [32];
+  undefined1 auVar23 [32];
+  
+  auVar1 = *param_3;
+  auVar2 = param_3[1];
+  lVar15 = (long)(int)ff_tx_tab_8_int32._4_4_;
+  auVar3 = vpshufd_avx(auVar1,0x4e);
+  auVar6._0_4_ = auVar3._0_4_ + auVar1._0_4_;
+  auVar6._4_4_ = auVar3._4_4_ + auVar1._4_4_;
+  auVar6._8_4_ = auVar3._8_4_ + auVar1._8_4_;
+  auVar6._12_4_ = auVar3._12_4_ + auVar1._12_4_;
+  auVar1 = vpsubd_avx(auVar3,auVar1);
+  auVar4 = vpshufd_avx(auVar2,0x4e);
+  auVar1 = vpblendd_avx2(auVar6,auVar1,0xc);
+  auVar3._0_4_ = auVar2._0_4_ + auVar4._0_4_;
+  auVar3._4_4_ = auVar2._4_4_ + auVar4._4_4_;
+  auVar3._8_4_ = auVar2._8_4_ + auVar4._8_4_;
+  auVar3._12_4_ = auVar2._12_4_ + auVar4._12_4_;
+  auVar2 = vpsubd_avx(auVar2,auVar4);
+  auVar2 = vshufps_avx(auVar3,auVar2,0x9c);
+  auVar6 = ZEXT116(0) * auVar1 | ZEXT116(1) * auVar1;
+  auVar1 = ZEXT116(1) * auVar1;
+  auVar21._16_16_ = auVar1;
+  auVar21._0_16_ = auVar6;
+  auVar23._16_16_ = auVar2;
+  auVar23._0_16_ = auVar2;
+  auVar5._0_4_ = auVar6._0_4_ + auVar2._0_4_;
+  auVar5._4_4_ = auVar6._4_4_ + auVar2._4_4_;
+  auVar5._8_4_ = auVar6._8_4_ + auVar2._8_4_;
+  auVar5._12_4_ = auVar6._12_4_ + auVar2._12_4_;
+  auVar5._16_4_ = auVar1._0_4_ + auVar2._0_4_;
+  auVar5._20_4_ = auVar1._4_4_ + auVar2._4_4_;
+  auVar5._24_4_ = auVar1._8_4_ + auVar2._8_4_;
+  auVar5._28_4_ = auVar1._12_4_ + auVar2._12_4_;
+  auVar21 = vpsubd_avx2(auVar21,auVar23);
+  auVar23 = vpblendd_avx2(auVar5,auVar21,0xf0);
+  *param_2 = auVar23;
+  iVar17 = *(int *)param_3[2] - *(int *)(param_3[2] + 8);
+  iVar7 = *(int *)(param_3[2] + 8) + *(int *)param_3[2];
+  *(int *)(param_2[1] + 8) = iVar17;
+  iVar12 = *(int *)(param_3[2] + 4) - *(int *)(param_3[2] + 0xc);
+  iVar9 = *(int *)(param_3[2] + 0xc) + *(int *)(param_3[2] + 4);
+  *(int *)(param_2[1] + 0xc) = iVar12;
+  lVar20 = iVar12 * lVar15;
+  iVar12 = *(int *)(param_3[3] + 0xc) + *(int *)(param_3[3] + 4);
+  iVar16 = *(int *)(param_3[3] + 8) + *(int *)param_3[3];
+  lVar18 = (*(int *)(param_3[3] + 4) - *(int *)(param_3[3] + 0xc)) * lVar15;
+  lVar11 = (*(int *)param_3[3] - *(int *)(param_3[3] + 8)) * lVar15;
+  uVar8 = iVar7 + iVar16;
+  iVar19 = (int)((ulong)(-lVar15 * (long)iVar17 + 0x40000000 + lVar20) >> 0x1f);
+  iVar10 = (int)((ulong)((lVar11 + 0x40000000) - lVar18) >> 0x1f);
+  iVar14 = (int)((ulong)(lVar11 + 0x40000000 + lVar18) >> 0x1f);
+  *(uint *)*param_2 = auVar5._0_4_ + uVar8;
+  iVar17 = (int)((ulong)(iVar17 * lVar15 + 0x40000000 + lVar20) >> 0x1f);
+  uVar13 = iVar9 - iVar12;
+  *(int *)(*param_2 + 0x14) = auVar21._20_4_ + (iVar16 - iVar7);
+  *(uint *)(*param_2 + 0x10) = auVar21._16_4_ + uVar13;
+  *(int *)(*param_2 + 4) = auVar5._4_4_ + iVar9 + iVar12;
+  *(int *)(*param_2 + 8) = auVar5._8_4_ + iVar10 + iVar17;
+  *(int *)(*param_2 + 0x1c) = auVar21._28_4_ + (iVar10 - iVar17);
+  *(int *)(*param_2 + 0x18) = auVar21._24_4_ + (iVar19 - iVar14);
+  auVar22._16_16_ = ZEXT116(1) * ZEXT416(uVar13);
+  auVar22._0_16_ = ZEXT116(0) * ZEXT416(uVar13) | ZEXT116(1) * ZEXT416(uVar8);
+  auVar21 = vpsubd_avx2(auVar23,auVar22);
+  param_2[1] = auVar21;
+  *(int *)(*param_2 + 0xc) = iVar14 + iVar19 + auVar5._12_4_;
+  return;
+}
+

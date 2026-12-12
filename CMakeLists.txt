@@ -1,0 +1,30 @@
+cmake_minimum_required(VERSION 3.16)
+project(LeonidaOffline VERSION 0.6 LANGUAGES CXX)
+
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(CMAKE_CXX_EXTENSIONS OFF)
+if(MSVC)
+  add_compile_options(/W4 /utf-8 /permissive-)
+else()
+  add_compile_options(-Wall -Wextra -Wpedantic)
+endif()
+
+add_library(leonida_core STATIC
+  src/menu.cpp src/language.cpp src/config.cpp
+  src/places.cpp src/community.cpp src/resample.cpp)
+target_include_directories(leonida_core PUBLIC src PRIVATE vendor)
+add_executable(leonida src/main.cpp)
+target_link_libraries(leonida PRIVATE leonida_core)
+
+include(CTest)
+if(BUILD_TESTING)
+  add_executable(menu_probe tests/menu_probe.cpp)
+  target_include_directories(menu_probe PRIVATE vendor)
+  target_link_libraries(menu_probe PRIVATE leonida_core)
+  foreach(name IN ITEMS menu language config places community resample)
+    add_executable(${name}_test tests/${name}_test.cpp)
+    target_link_libraries(${name}_test PRIVATE leonida_core)
+    add_test(NAME ${name} COMMAND ${name}_test)
+  endforeach()
+endif()

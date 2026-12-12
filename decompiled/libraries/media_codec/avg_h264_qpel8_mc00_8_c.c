@@ -1,0 +1,110 @@
+/* Static decompilation of LeonidaLoader_v0.6.elf. Types and names may be inferred. */
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void avg_h264_qpel8_mc00_8_c(ulong *param_1,ulong *param_2,long param_3)
+
+{
+  ulong uVar1;
+  ulong uVar2;
+  undefined1 auVar3 [16];
+  undefined1 auVar4 [16];
+  undefined1 auVar5 [16];
+  undefined1 auVar6 [16];
+  undefined1 auVar7 [16];
+  undefined1 auVar8 [16];
+  undefined1 auVar9 [16];
+  undefined1 auVar10 [16];
+  undefined1 auVar11 [16];
+  undefined1 auVar12 [16];
+  undefined1 auVar13 [16];
+  undefined1 auVar14 [16];
+  undefined1 auVar15 [16];
+  undefined1 auVar16 [16];
+  undefined1 auVar17 [16];
+  undefined1 auVar18 [16];
+  undefined1 auVar19 [16];
+  
+  auVar12._8_8_ = 0;
+  auVar12._0_8_ = *param_2 ^ *param_1;
+  auVar12 = vpsrld_avx(auVar12,1);
+  auVar3._4_4_ = _UNK_005e4c88;
+  auVar3._0_4_ = _UNK_005e4c88;
+  auVar3._8_4_ = _UNK_005e4c88;
+  auVar3._12_4_ = _UNK_005e4c88;
+  auVar12 = vpand_avx(auVar12,auVar3);
+  auVar4._8_8_ = 0;
+  auVar4._0_8_ = *param_2 | *param_1;
+  auVar12 = vpsubd_avx(auVar4,auVar12);
+  *param_1 = auVar12._0_8_;
+  auVar13._8_8_ = 0;
+  auVar13._0_8_ = *(ulong *)((long)param_2 + param_3) ^ *(ulong *)((long)param_1 + param_3);
+  auVar12 = vpsrld_avx(auVar13,1);
+  auVar12 = vpand_avx(auVar12,auVar3);
+  auVar5._8_8_ = 0;
+  auVar5._0_8_ = *(ulong *)((long)param_2 + param_3) | *(ulong *)((long)param_1 + param_3);
+  auVar12 = vpsubd_avx(auVar5,auVar12);
+  *(long *)((long)param_1 + param_3) = auVar12._0_8_;
+  uVar1 = *(ulong *)((long)param_2 + param_3 * 2);
+  uVar2 = *(ulong *)((long)param_1 + param_3 * 2);
+  auVar14._8_8_ = 0;
+  auVar14._0_8_ = uVar1 ^ uVar2;
+  auVar12 = vpsrld_avx(auVar14,1);
+  auVar12 = vpand_avx(auVar12,auVar3);
+  auVar6._8_8_ = 0;
+  auVar6._0_8_ = uVar1 | uVar2;
+  auVar12 = vpsubd_avx(auVar6,auVar12);
+  *(long *)((long)param_1 + param_3 * 2) = auVar12._0_8_;
+  uVar1 = *(ulong *)((long)param_2 + param_3 * 3);
+  uVar2 = *(ulong *)((long)param_1 + param_3 * 3);
+  auVar15._8_8_ = 0;
+  auVar15._0_8_ = uVar1 ^ uVar2;
+  auVar12 = vpsrld_avx(auVar15,1);
+  auVar12 = vpand_avx(auVar12,auVar3);
+  auVar7._8_8_ = 0;
+  auVar7._0_8_ = uVar1 | uVar2;
+  auVar12 = vpsubd_avx(auVar7,auVar12);
+  *(long *)((long)param_1 + param_3 * 3) = auVar12._0_8_;
+  uVar1 = *(ulong *)((long)param_2 + param_3 * 4);
+  uVar2 = *(ulong *)((long)param_1 + param_3 * 4);
+  auVar16._8_8_ = 0;
+  auVar16._0_8_ = uVar1 ^ uVar2;
+  auVar12 = vpsrld_avx(auVar16,1);
+  auVar12 = vpand_avx(auVar12,auVar3);
+  auVar8._8_8_ = 0;
+  auVar8._0_8_ = uVar1 | uVar2;
+  auVar12 = vpsubd_avx(auVar8,auVar12);
+  *(long *)((long)param_1 + param_3 * 4) = auVar12._0_8_;
+  uVar1 = *(ulong *)((long)param_2 + param_3 * 5);
+  uVar2 = *(ulong *)((long)param_1 + param_3 * 5);
+  auVar17._8_8_ = 0;
+  auVar17._0_8_ = uVar1 ^ uVar2;
+  auVar12 = vpsrld_avx(auVar17,1);
+  auVar12 = vpand_avx(auVar12,auVar3);
+  auVar9._8_8_ = 0;
+  auVar9._0_8_ = uVar1 | uVar2;
+  auVar12 = vpsubd_avx(auVar9,auVar12);
+  *(long *)((long)param_1 + param_3 * 5) = auVar12._0_8_;
+  uVar1 = *(ulong *)((long)param_2 + param_3 * 6);
+  uVar2 = *(ulong *)((long)param_1 + param_3 * 6);
+  auVar18._8_8_ = 0;
+  auVar18._0_8_ = uVar1 ^ uVar2;
+  auVar12 = vpsrld_avx(auVar18,1);
+  auVar12 = vpand_avx(auVar12,auVar3);
+  auVar10._8_8_ = 0;
+  auVar10._0_8_ = uVar1 | uVar2;
+  auVar12 = vpsubd_avx(auVar10,auVar12);
+  *(long *)((long)param_1 + param_3 * 6) = auVar12._0_8_;
+  uVar1 = *(ulong *)((long)param_2 + param_3 * 7);
+  uVar2 = *(ulong *)((long)param_1 + param_3 * 7);
+  auVar19._8_8_ = 0;
+  auVar19._0_8_ = uVar1 ^ uVar2;
+  auVar12 = vpsrld_avx(auVar19,1);
+  auVar12 = vpand_avx(auVar12,auVar3);
+  auVar11._8_8_ = 0;
+  auVar11._0_8_ = uVar1 | uVar2;
+  auVar12 = vpsubd_avx(auVar11,auVar12);
+  *(long *)((long)param_1 + param_3 * 7) = auVar12._0_8_;
+  return;
+}
+
